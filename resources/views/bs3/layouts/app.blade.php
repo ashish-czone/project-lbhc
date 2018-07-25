@@ -66,7 +66,6 @@
 <!-- ================ -->
 <div class="page-wrapper">
     <!-- header-container start -->
-    @include('elements.header')
     @yield('header')
     <!-- header-container end -->
     <!-- banner start -->
