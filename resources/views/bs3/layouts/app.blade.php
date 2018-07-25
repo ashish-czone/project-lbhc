@@ -107,7 +107,7 @@
 
     <!-- section start -->
     <!-- ================ -->
-    @include('elements.section4')
+    @include('elements.section2')
     <!-- section end -->
 
     <!-- section start -->
