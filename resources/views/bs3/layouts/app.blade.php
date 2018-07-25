@@ -87,7 +87,6 @@
     <!-- section end -->
 
     <!-- section start -->
-    <!-- ================ -->
     <section class="section clearfix">
         <div class="container">
             <div class="row">
@@ -103,20 +102,10 @@
             </div>
         </div>
     </section>
-    <!-- section end -->
-
-    <!-- section start -->
-    <!-- ================ -->
     @include('elements.section2')
-    <!-- section end -->
-
-    <!-- section start -->
-    <!-- ================ -->
     @include('elements.team')
     @include('elements.testimonials')
     <!-- section end -->
-
-
     @include('elements.footer')
 
 </div>
