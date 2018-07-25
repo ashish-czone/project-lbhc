@@ -162,6 +162,18 @@
 <script src="{{ asset( theme_url('js/template.js')) }}"></script>
 <!-- Custom Scripts -->
 <script src="{{ asset( theme_url('js/custom.js')) }}"></script>
+<?php $jsIncludes = view()->shared('jsIncludes', []); ?>
+@foreach($jsIncludes  as $key   =>  $value)
+    @if(is_array($value))
+            @foreach($value as $v)
+                <script  src="{{$v}}"></script>
+            @endforeach
+    @else
+            <script  src="{{$value}}"></script>
+    @endif
 
+@endforeach
+
+@stack('script')
 </body>
 </html>
