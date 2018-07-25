@@ -1,6 +1,6 @@
 {
-    "name": "czone-tech/project-base",
-    "description": "Base project",
+    "name": "czone-tech/project-lbhc",
+    "description": "Living Beyond Health Care Project",
     "license": "proprietary",
     "type": "project",
     "homepage": "http://www.czonetechnologies.com",
@@ -22,53 +22,12 @@
         "2": {
             "type": "git",
             "url": "git@gitlab.com:czone-tech-packages/theme.git"
-        },
-        "3": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/ecommerce.git"
-        },
-        "4": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/attributes.git"
-        },
-        "5": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/sales.git"
-        },
-        "6": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/shipments.git"
-        },
-        "7": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/tax.git"
-        },
-        "8": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/axis-gateway.git"
-        },
-        "9": {
-            "type": "git",
-            "url": "git@gitlab.com:czone-tech-packages/paytm-gateway.git"
-        },
-        "HR": {
-            "type": "vcs",
-            "url": "git@gitlab.com:czone-tech-packages/HR.git"
-        },
-        "10": {
-            "type": "vcs",
-            "url": "git@gitlab.com:czone-tech-packages/api-explorer.git"
         }
     },
     "require": {
         "php": "^7.0",
-        "czone-tech-packages/HR": "dev-master",
-        "czone-tech-packages/api-explorer": "dev-1.0-dev",
-        "czone-tech-packages/axis-gateway": "dev-1.0-dev",
         "czone-tech-packages/cms": "dev-1.0-dev",
         "czone-tech-packages/core": "dev-1.0-dev",
-        "czone-tech-packages/ecommerce": "dev-1.0-dev",
-        "czone-tech-packages/paytm-gateway": "dev-1.0-dev",
         "czone-tech-packages/theme": "dev-1.0-dev",
         "fideloper/proxy": "~3.3",
         "laravel/framework": "5.5.*",
