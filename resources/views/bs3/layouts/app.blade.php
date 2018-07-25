@@ -1,17 +1,41 @@
+@php
+    $faviconId = config('theme.favicon');
+    if($faviconId){
+        $favicon = \Czone\Core\Media\Models\Media::find($faviconId);
+    }
+@endphp
 <!DOCTYPE html>
 <html dir="ltr" lang="zxx">
 
 <head>
     <meta charset="utf-8">
     <title>{{config('app.name')}} - @yield('title')</title>
-    <meta name="description" content="The Project a Bootstrap-based, Responsive HTML5 Template">
-    <meta name="author" content="author">
+
+    <!-- Google Analytics -->
+    @if(config('google.analytics_key'))
+    <script>
+        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+        })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+        ga('create', '{{config('google.analytics_key')}}', 'auto');
+        ga('send', 'pageview');
+    </script>
+    @endif
+    <!-- End Google Analytics -->
 
     <!-- Mobile Meta -->
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="csrf-token" content="{{ csrf_token() }}"/>
+    <meta name="title" content="{{isset($meta_title)?$meta_title:config('app.metafields_title')}}"/>
+    <meta name="description" content="{{isset($meta_description)?$meta_description:config('app.metafields_description')}}"/>
+    <meta name="keywords" content="{{isset($meta_keywords)?$meta_keywords:config('app.metafields_keywords')}}"/>
+    <meta name="author" content="author">
 
-    <!-- Favicon -->
-    <link rel="shortcut icon" href="images/favicon.ico">
+    @if(isset($favicon) && !$favicon->isEmpty())
+    <link rel="icon" href="{{$favicon->first()->file}}" type="image/x-icon" />
+    @endif
 
     <!-- Web Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,500,500i,700,700i" rel="stylesheet">
