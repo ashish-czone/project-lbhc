@@ -10,7 +10,7 @@ $menues = \Czone\Theme\Menus\Models\Menu::with(['menuItems' => function($query){
     }]);
 }])
 ->get();
-//var_dump($menues[0]->menuItems->toArray(),$menues[1]->menuItems->toArray(), $menues->toArray());exit;
+//dd($menues[0]->menuItems->toArray(),$menues[1]->menuItems->toArray(), $menues->toArray());
 @endphp
 <ul class="navbar-nav ml-xl-auto">
 
