@@ -1,4 +1,4 @@
-@extends('layouts.app', ['bodyClasses' => 'templatePage notouch', 'meta_description' =>  $page->metafields_description])
+@extends('layouts.app', ['meta_description' =>  $page->metafields_description])
 @section('title')
     {{!empty($page->metafields_title)?$page->metafields_title:$page->title}}
 @endsection
@@ -8,7 +8,7 @@
             <!-- Content -->
             <div id="content" class="clearfix">
 
-                {!! \Czone\Theme\ThemeHelper::breadcrumbs([
+                <?php /*?>{!! \Czone\Theme\ThemeHelper::breadcrumbs([
                         [
                             'title' =>  'Home',
                             'href'  =>  route('home')
@@ -17,7 +17,7 @@
                             'title' =>$page->title,
                             'href'  =>  '#'
                         ]
-                ]) !!}
+                ]) !!}<?php */?>
 
                 <section class="content">
                     <div class="container">
