@@ -1,5 +1,4 @@
 @php
-//$menues = \Czone\Theme\Menus\Models\Menu::with('menuItems')->get();
 $menues = \Czone\Theme\Menus\Models\Menu::with(['menuItems' => function($query){
     $query->orderBy('position', 'ASC');
     $query->with(['children' => function($query){
