@@ -16,7 +16,7 @@ $menues = \Czone\Theme\Menus\Models\Menu::with(['menuItems' => function($query){
 
     @foreach($menues as $menue)
     <li class="nav-item dropdown">
-        <a href="portfolio-grid-2-3-col.html" class="nav-link @if(!$menue->menuItems->isEmpty()) dropdown-toggle @endif" id="fifth-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{$menue->title}}</a>
+        <a href="#" class="nav-link @if(!$menue->menuItems->isEmpty()) dropdown-toggle @endif" id="fifth-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{$menue->title}}</a>
         @if(!$menue->menuItems->isEmpty())
         <ul class="dropdown-menu" aria-labelledby="fifth-dropdown">
             @foreach($menue->menuItems as $menuItem)
