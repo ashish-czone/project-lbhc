@@ -13,12 +13,12 @@ $menues = \Czone\Theme\Menus\Models\Menu::with(['menuItems' => function($query){
 @endphp
 <ul class="navbar-nav ml-xl-auto">
 
-    @foreach($menues as $menue)
+    @foreach($menues as $menu)
     <li class="nav-item dropdown">
-        <a href="#" class="nav-link @if(!$menue->menuItems->isEmpty()) dropdown-toggle @endif" id="fifth-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{$menue->title}}</a>
-        @if(!$menue->menuItems->isEmpty())
+        <a href="#" class="nav-link @if(!$menu->menuItems->isEmpty()) dropdown-toggle @endif" id="fifth-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{$menu->title}}</a>
+        @if(!$menu->menuItems->isEmpty())
         <ul class="dropdown-menu" aria-labelledby="fifth-dropdown">
-            @foreach($menue->menuItems as $menuItem)
+            @foreach($menu->menuItems as $menuItem)
                 <li class="dropdown">
                     <a href="#" @if(!$menuItem->children->isEmpty())class="dropdown-toggle" data-toggle="dropdown"@endif>{{$menuItem->title}}</a>
                     @if(!$menuItem->children->isEmpty())
