@@ -42,6 +42,11 @@ $(function () {
     /**
      * Enable bootstrap tooltip and popovers
      */
+    $('[data-toggle=tab]').on('click', function (e) {
+        e.preventDefault()
+        $(this).tab('show');
+    })
+
     $('[data-toggle=tooltip]').bstooltip();
 
     $("[data-toggle=popover]").popover();
