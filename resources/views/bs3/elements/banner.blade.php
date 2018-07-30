@@ -15,7 +15,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                 <ul class="slides">
 
                     @foreach($banners as $banner)
-                    <li data-transition="random" data-slotamount="default" data-masterspeed="default" data-title="Wellcome">
+                    <li data-transition="random" data-slotamount="default" data-masterspeed="default" data-title="">
 
                         <!-- main image -->
                         <img src="{!! $banner->image->file !!}" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover"  class="rev-slidebg">
