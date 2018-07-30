@@ -1,3 +1,7 @@
+@php
+$banners = \Czone\Theme\Banners\Models\ThemeBanner::where('status', 'published')->get();
+//var_dump($banners->toArray());exit;
+@endphp
 <div class="banner clearfix">
 
     <!-- slideshow start -->
