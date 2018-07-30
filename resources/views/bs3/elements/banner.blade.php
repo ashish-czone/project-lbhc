@@ -41,7 +41,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                              data-transform_in="y:[100%];sX:1;sY:1;o:0;s:1150;e:Power4.easeInOut;"
                              data-transform_out="y:[100%];s:1000;e:Power2.easeInOut;"
                              data-mask_in="x:0px;y:[100%];s:inherit;e:inherit;"
-                             data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;">Compassionate care
+                             data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;">{{$banner->top_text}}
                         </div>
 
                         <!-- LAYER NR. 2 -->
@@ -53,7 +53,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                              data-transform_in="y:[100%];sX:1;sY:1;s:850;e:Power4.easeInOut;"
                              data-transform_out="y:[100%];s:1000;e:Power2.easeInOut;"
                              data-mask_in="x:0px;y:0px;s:inherit;e:inherit;"
-                             data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;">Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br> Nesciunt, maiores, aliquid. Repellat eum numquam aliquid culpa offici, <br> tenetur fugiat dolorum sapiente eligendi...
+                             data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;">{{$banner->center_text}}
                         </div>
 
                         <!-- LAYER NR. 3 -->
