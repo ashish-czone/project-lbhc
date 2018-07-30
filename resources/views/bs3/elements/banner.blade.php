@@ -57,6 +57,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                         </div>
 
                         <!-- LAYER NR. 3 -->
+                        @if($banner->link_text)
                         <div class="tp-caption small_dark"
                              data-x="left"
                              data-y="410"
@@ -65,8 +66,9 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                              data-transform_in="y:[100%];sX:1;sY:1;o:0;s:600;e:Power4.easeInOut;"
                              data-transform_out="y:[100%];s:1000;e:Power2.easeInOut;"
                              data-mask_in="x:0px;y:[100%];s:inherit;e:inherit;"
-                             data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;"><a href="{!! $banner->link !!}" class="btn btn-dark btn-default btn-animated">Learn More <i class="fa fa-arrow-right"></i></a>
+                             data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;"><a href="{!! $banner->link !!}" class="btn btn-dark btn-default btn-animated">{{ $banner->link_text }}<i class="fa fa-arrow-right"></i></a>
                         </div>
+                        @endif
 
                     </li>
                     @endforeach
