@@ -14,7 +14,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
             <div id="slider-banner-fullwidth-big-height" class="slider-banner-fullwidth-big-height rev_slider" data-version="5.0">
                 <ul class="slides">
 
-                   @foreach($banners as $banner)
+                    @foreach($banners as $banner)
                     <li data-transition="random" data-slotamount="default" data-masterspeed="default" data-title="Wellcome">
 
                         <!-- main image -->
