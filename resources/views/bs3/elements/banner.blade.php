@@ -18,7 +18,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                     <li data-transition="random" data-slotamount="default" data-masterspeed="default" data-title="Wellcome">
 
                         <!-- main image -->
-                        <img src="{!! $banner->image->path !!}" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover"  class="rev-slidebg">
+                        <img src="{!! $banner->image->file !!}" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover"  class="rev-slidebg">
 
                         <!-- Transparent Background -->
                         <div class="tp-caption light-translucent-bg"
