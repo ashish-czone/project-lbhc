@@ -32,29 +32,38 @@
                 <div class="row">
                     <div class="col-lg-8">
                         <div class="footer-content">
-                            <div class="logo-footer"><img id="logo-footer" src="{{ asset( theme_url('images/logo_dark_cyan.png'))}}" alt=""></div>
+                            <div class="logo-footer"><img id="logo-footer" @if(isset($logo) && !$logo->isEmpty())
+                                src="{{$logo->first()->file}}"
+                                                          @endif
+                                                          alt="{{config('app.name')}}"></div>
                             <div class="row">
                                 <div class="col-lg-6">
                                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus illo vel dolorum soluta consectetur doloribus sit. Delectus non tenetur odit dicta vitae debitis suscipit doloribus. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed dolore fugit vitae quia dicta inventore reiciendis. Ipsa, aut voluptas quaerat.</p>
                                     <ul class="social-links circle animated-effect-1">
-                                        @if(config('facebook'))
-                                            <li class="facebook"><a href="{{config('facebook')}}" target="_blank"><i class="fa fa-facebook"></i></a></li>
-                                        @endif
                                         @if(config('twitter'))
                                             <li class="twitter"><a href="{{config('twitter')}}" target="_blank"><i class="fa fa-twitter"></i></a></li>
                                         @endif
-                                        @if(config('googleplus'))
-                                            <li class="googleplus"><a href="{{config('googleplus')}}" target="_blank"><i class="fa fa-google-plus"></i></a></li>
+                                        @if(config('skype'))
+                                            <li class="skype"><a href="{{config('skype')}}" target="_blank"><i class="fa fa-skype"></i></a></li>
                                         @endif
                                         @if(config('linkedin'))
                                             <li class="linkedin"><a href="{{config('linkedin')}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
                                         @endif
-                                        <!--<li class="xing"><a href="#"><i class="fa fa-xing"></i></a></li>-->
-                                        @if(config('skype'))
-                                            <li class="skype"><a href="{{config('skype')}}" target="_blank"><i class="fa fa-skype"></i></a></li>
+                                        @if(config('googleplus'))
+                                            <li class="googleplus"><a href="{{config('googleplus')}}" target="_blank"><i class="fa fa-google-plus"></i></a></li>
                                         @endif
-                                        @if(config('skype'))
-                                            <li class="youtube"><a href="{{config('skype')}}" target="_blank"><i class="fa fa-youtube"></i></a></li>
+                                        @if(config('youtube'))
+                                            <li class="youtube"><a href="{{config('youtube')}}" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+                                        @endif
+                                        @if(config('flickr'))
+                                            <li class="flickr"><a href="{{config('flickr')}}" target="_blank"><i class="fa fa-flickr"></i></a></li>
+                                        @endif
+
+                                        @if(config('facebook'))
+                                            <li class="facebook"><a href="{{config('facebook')}}" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                                        @endif
+                                        @if(config('pinterest'))
+                                            <li class="pinterest"><a href="{{config('pinterest')}}" target="_blank"><i class="fa fa-pinterest"></i></a></li>
                                         @endif
                                     </ul>
                                     <ul class="list-icons">
