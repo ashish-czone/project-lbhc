@@ -145,12 +145,15 @@
 
                                     <!-- logo -->
                                     <div id="logo-mobile" class="logo">
-                                        <a href="index.html"><img id="logo-img-mobile" src="{{ asset( theme_url('images/logo_dark_cyan.png'))}}" alt="The Project"></a>
+                                        <a href="{{asset('/')}}"><img id="logo-img-mobile" @if(isset($logo) && !$logo->isEmpty())
+                                            src="{{$logo->first()->file}}"
+                                                                      @endif
+                                                                      alt="{{config('app.name')}}"></a>
                                     </div>
 
                                     <!-- name-and-slogan -->
                                     <div class="site-slogan">
-                                        Multipurpose HTML5 Template
+
                                     </div>
 
                                 </div>
