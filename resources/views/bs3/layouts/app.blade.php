@@ -1,8 +1,11 @@
 @php
-    $faviconId = config('theme.favicon');
-    if($faviconId){
-        $favicon = \Czone\Core\Media\Models\Media::find($faviconId);
-    }
+        if(config('theme.logo')){
+            $logo = \Czone\Core\Media\Models\Media::find(config('theme.logo'));
+        }
+        $faviconId = config('theme.favicon');
+        if($faviconId){
+            $favicon = \Czone\Core\Media\Models\Media::find($faviconId);
+        }
 @endphp
 <!DOCTYPE html>
 <html dir="ltr" lang="zxx">

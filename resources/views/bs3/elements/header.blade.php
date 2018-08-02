@@ -78,12 +78,16 @@
 
                         <!-- logo -->
                         <div id="logo" class="logo">
-                            <a href="index.html"><img id="logo_img" src="{{ asset( theme_url('images/logo_dark_cyan.png'))}}" alt="The Project"></a>
+                            <a href="#"><img id="logo_img"
+                                             @if(isset($logo) && !$logo->isEmpty())
+                                             src="{{$logo->first()->file}}"
+                                             @endif
+                                             alt="{{config('app.name')}}"></a>
                         </div>
 
                         <!-- name-and-slogan -->
                         <div class="site-slogan">
-                            Multipurpose HTML5 Template
+
                         </div>
 
                     </div>
