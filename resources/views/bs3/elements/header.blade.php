@@ -78,7 +78,7 @@
 
                         <!-- logo -->
                         <div id="logo" class="logo">
-                            <a href="#"><img id="logo_img"
+                            <a href=""><img id="logo_img"
                                              @if(isset($logo) && !$logo->isEmpty())
                                              src="{{$logo->first()->file}}"
                                              @endif
