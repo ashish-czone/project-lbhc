@@ -13,14 +13,31 @@
                     <!-- ================ -->
                     <div class="header-top-first clearfix">
                         <ul class="social-links circle small clearfix hidden-sm-down">
-                            <li class="twitter"><a href="#"><i class="fa fa-twitter"></i></a></li>
-                            <li class="skype"><a href="#"><i class="fa fa-skype"></i></a></li>
-                            <li class="linkedin"><a href="{{config('linkedin')}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-                            <li class="googleplus"><a href="#"><i class="fa fa-google-plus"></i></a></li>
-                            <li class="youtube"><a href="#"><i class="fa fa-youtube-play"></i></a></li>
-                            <li class="flickr"><a href="#"><i class="fa fa-flickr"></i></a></li>
-                            <li class="facebook"><a href="{{config('facebook')}}" target="_blank"><i class="fa fa-facebook"></i></a></li>
-                            <li class="pinterest"><a href="{{config('pinterest')}}" target="_blank"><i class="fa fa-pinterest"></i></a></li>
+                            @if(config('twitter'))
+                                <li class="twitter"><a href="{{config('twitter')}}" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                            @endif
+                            @if(config('skype'))
+                                <li class="skype"><a href="{{config('skype')}}" target="_blank"><i class="fa fa-skype"></i></a></li>
+                            @endif
+                            @if(config('linkedin'))
+                                <li class="linkedin"><a href="{{config('linkedin')}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
+                            @endif
+                            @if(config('googleplus'))
+                                <li class="googleplus"><a href="{{config('googleplus')}}" target="_blank"><i class="fa fa-google-plus"></i></a></li>
+                            @endif
+                            @if(config('youtube'))
+                                <li class="youtube"><a href="{{config('youtube')}}" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+                            @endif
+                            @if(config('flickr'))
+                                <li class="flickr"><a href="{{config('flickr')}}" target="_blank"><i class="fa fa-flickr"></i></a></li>
+                            @endif
+
+                            @if(config('facebook'))
+                                <li class="facebook"><a href="{{config('facebook')}}" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                            @endif
+                            @if(config('pinterest'))
+                                <li class="pinterest"><a href="{{config('pinterest')}}" target="_blank"><i class="fa fa-pinterest"></i></a></li>
+                            @endif
                         </ul>
                         <div class="social-links hidden-md-up circle small">
                             <div class="btn-group dropdown">
