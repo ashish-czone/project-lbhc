@@ -2,7 +2,7 @@
  * Version: 2.1
  */
 
-// Notify Plugin - Code for the demo site of HtmlCoder
+// Notify Plugin
 // You can delete the code below
 //-----------------------------------------------
 (function($) {
