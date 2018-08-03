@@ -1,6 +1,6 @@
 @php
-    /*$doctors = \Czone\Theme\Testimonials\Models\Testimonial::with('image')->where('status', \Czone\Theme\Testimonials\Models\Testimonial::STATUS_PUBLISHED)->get();
-    var_dump($doctors->toArray());exit;*/
+    $doctors = \Czone\HealthCare\Models\Doctor::with('image')->get();
+   //var_dump($doctors->toArray());exit;
 @endphp
 <section class="clearfix">
     <div class="container pv-20">
@@ -14,21 +14,23 @@
     </div>
     <div class="row grid-space-0">
 
+        @foreach($doctors as $doctor)
         <div class="col-lg-3 col-md-6">
             <div class="image-box team-member shadow mb-20">
                 <div class="overlay-container overlay-visible">
-                    <img src="{{ asset( theme_url('images/medical-team-member-1.jpg'))}}" alt="">
-                    <a href="#" class="overlay-link" title="Jane Doe - CEO"><i class="fa fa-link"></i></a>
+                    <img src="{!! @$testimonial->image->file?$testimonial->image->file:asset( theme_url('images/medical-team-member-1.jpg')) !!}" alt="">
+                    <a href="#" class="overlay-link" title="{{$doctor->title}}"><i class="fa fa-link"></i></a>
                     <div class="overlay-bottom">
                         <div class="text">
-                            <h3 class="title">Dr. Jane Doe</h3>
+                            <h3 class="title">{{$doctor->title}}</h3>
                             <div class="separator light"></div>
-                            <p class="small margin-clear"><em>Diabetologists‎ <br> Lorem ipsum dolor sit</em></p>
+                            <p class="small margin-clear"><em>Diabetologists‎</em></p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+       @endforeach
 
     </div>
 </section>
