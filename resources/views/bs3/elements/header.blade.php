@@ -78,6 +78,7 @@
 
                     <!-- header-top-second start -->
                     <!-- ================ -->
+                    <div id="google_translate_element" style="position: absolute;"></div>
                     <div id="header-top-second"  class="clearfix text-right">
                         <ul class="list-inline">
                             <li class="list-inline-item"><a class="link-light" href="#"><i class="fa fa-user-md pr-1"></i>Find a Doctor</a></li>
