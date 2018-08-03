@@ -82,8 +82,6 @@
                     <div id="header-top-second"  class="clearfix text-right">
                         <ul class="list-inline">
                             <li class="list-inline-item"><a class="link-light" href="#"><i class="fa fa-user-md pr-1"></i>Find a Doctor</a></li>
-                            <li class="list-inline-item"><a class="link-light" href="#"><i class="fa fa-flask pr-1"></i>Researches</a></li>
-                            <li class="list-inline-item"><a class="link-light" href="#"><i class="fa fa-info-circle pr-1"></i>Information</a></li>
                             <li class="list-inline-item hidden-md-down"><strong class="pl-1">Call Us:</strong> +12 123 123 123</li>
                         </ul>
                     </div>
