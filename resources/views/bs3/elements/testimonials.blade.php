@@ -1,6 +1,6 @@
 @php
     $testimonials = \Czone\Theme\Testimonials\Models\Testimonial::with('image')->where('status', \Czone\Theme\Testimonials\Models\Testimonial::PUBLISH_STATUS_PUBLISHED)->get();
-    //var_dump($testimonials->toArray());exit;
+    //var_dump($testimonials->toArray(), @$testimonials[0]->image->file_thumbnails);exit;
 @endphp
 <section class="clearfix">
     <div class="slick-carousel space-bottom content-slider">
@@ -12,7 +12,7 @@
                         <div class="col-md-8">
                             <div class="testimonial text-center">
                                 <div class="testimonial-image">
-                                    <img src="{!! @$testimonial->image->file?$testimonial->image->file:asset( theme_url('images/testimonial-1.jpg')) !!}" alt="" title="" class="rounded-circle">
+                                    <img src="{!! isset($testimonial->image->file_thumbnails['SMALL'])?$testimonial->image->file_thumbnails['SMALL']:asset( theme_url('images/testimonial-1.jpg')) !!}" alt="" title="" class="rounded-circle">
                                 </div>
                                 <h3 class="mt-3">{{$testimonial->testimonial_name}}!</h3>
                                 <div class="separator"></div>
