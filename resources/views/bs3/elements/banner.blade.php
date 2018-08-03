@@ -1,6 +1,6 @@
 @php
 $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status', \Czone\Theme\Banners\Models\ThemeBanner::PUBLISH_STATUS_PUBLISHED)->get();
-//var_dump($banners->toArray());exit;
+//var_dump($banners->toArray(), @$banners[0]->image->file_thumbnails);exit;
 @endphp
 <div class="banner clearfix">
 
