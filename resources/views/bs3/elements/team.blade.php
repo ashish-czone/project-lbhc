@@ -1,6 +1,6 @@
 @php
     $doctors = \Czone\HealthCare\Models\Doctor::with('image')->get();
-   //var_dump($doctors->toArray());exit;
+   var_dump($doctors->toArray());exit;
 @endphp
 <section class="clearfix">
     <div class="container pv-20">
@@ -18,7 +18,7 @@
         <div class="col-lg-3 col-md-6">
             <div class="image-box team-member shadow mb-20">
                 <div class="overlay-container overlay-visible">
-                    <img src="{!! @$testimonial->image->file?$testimonial->image->file:asset( theme_url('images/medical-team-member-1.jpg')) !!}" alt="">
+                    <img src="{!! @$doctor->image->file?$doctor->image->file:asset( theme_url('images/medical-team-member-1.jpg')) !!}" alt="">
                     <a href="#" class="overlay-link" title="{{$doctor->title}}"><i class="fa fa-link"></i></a>
                     <div class="overlay-bottom">
                         <div class="text">
