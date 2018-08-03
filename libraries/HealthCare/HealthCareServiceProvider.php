@@ -72,27 +72,8 @@ class HealthCareServiceProvider extends ServiceProvider
                     'icon' => 'fa-th-list',
                     'children' => [
 
-                                            [
-                                'title' =>  'hospitals_doctors',
-                                'url'   =>  url('/admin/HealthCare/hospitals_doctors/index'),
-                                'matches' =>  'admin/HealthCare/hospitals_doctors/*',
-                                'priority' => 1,
-                                'permission' => \Auth::user()->can( 'accessRule', [
-                                        \Czone\HealthCare\Models\HospitalsDoctor::class,
-                                        HealthCareConstants::PERM_HOSPITALS_DOCTORS_VIEW
-                                    ] )
-                            ],
 
-                                            [
-                                'title' =>  'hospitals_specialities',
-                                'url'   =>  url('/admin/HealthCare/hospitals_specialities/index'),
-                                'matches' =>  'admin/HealthCare/hospitals_specialities/*',
-                                'priority' => 1,
-                                'permission' => \Auth::user()->can( 'accessRule', [
-                                        \Czone\HealthCare\Models\HospitalsSpeciality::class,
-                                        HealthCareConstants::PERM_HOSPITALS_SPECIALITIES_VIEW
-                                    ] )
-                            ],
+
 
                                             [
                                 'title' =>  'hospitals',
@@ -105,27 +86,8 @@ class HealthCareServiceProvider extends ServiceProvider
                                     ] )
                             ],
 
-                                            [
-                                'title' =>  'doctors_specialities',
-                                'url'   =>  url('/admin/HealthCare/doctors_specialities/index'),
-                                'matches' =>  'admin/HealthCare/doctors_specialities/*',
-                                'priority' => 1,
-                                'permission' => \Auth::user()->can( 'accessRule', [
-                                        \Czone\HealthCare\Models\DoctorsSpeciality::class,
-                                        HealthCareConstants::PERM_DOCTORS_SPECIALITIES_VIEW
-                                    ] )
-                            ],
 
-                                            [
-                                'title' =>  'hospitals_doctors',
-                                'url'   =>  url('/admin/HealthCare/hospitals_doctors/index'),
-                                'matches' =>  'admin/HealthCare/hospitals_doctors/*',
-                                'priority' => 1,
-                                'permission' => \Auth::user()->can( 'accessRule', [
-                                        \Czone\HealthCare\Models\HospitalsDoctor::class,
-                                        HealthCareConstants::PERM_HOSPITALS_DOCTORS_VIEW
-                                    ] )
-                            ],
+
 
                                             [
                                 'title' =>  'doctors',
