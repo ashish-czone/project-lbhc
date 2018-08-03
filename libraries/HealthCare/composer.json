@@ -1,0 +1,31 @@
+{
+    "name": "czone-tech-packages/HealthCare",
+    "description": "Package",
+    "license": "proprietary",
+    "type": "laravel-library",
+    "homepage": "http://www.czonetechnologies.com",
+    "authors": [
+        {
+            "name": "Ashish Goel",
+            "email": "ashish@czonetechnologies.com"
+        }
+    ],
+    "require": {
+        "php": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Czone\\HealthCare\\": ""
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Czone\\HealthCare\\HealthCareServiceProvider"
+            ]
+        },
+        "branch-alias": {
+            "dev-master": "1.0-dev"
+        }
+    }
+}

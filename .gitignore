@@ -15,6 +15,7 @@ yarn-error.log
 .env
 /packages/czone
 /czone-tech/packages
-/libraries
+/libraries/*
+!/libraries/HealthCare
 
 /public/*.json
