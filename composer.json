@@ -26,9 +26,9 @@
     },
     "require": {
         "php": "^7.0",
-        "czone-tech-packages/cms": "dev-1.1-dev",
-        "czone-tech-packages/core": "dev-1.1-dev",
-        "czone-tech-packages/theme": "dev-1.1-dev",
+        "czone-tech-packages/cms": "dev-1.0-dev",
+        "czone-tech-packages/core": "dev-1.0-dev",
+        "czone-tech-packages/theme": "dev-1.0-dev",
         "fideloper/proxy": "~3.3",
         "laravel/framework": "5.5.*",
         "laravel/tinker": "^1.0",
