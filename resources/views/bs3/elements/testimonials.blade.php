@@ -1,5 +1,5 @@
 @php
-    $testimonials = \Czone\Theme\Testimonials\Models\Testimonial::with('image')->where('status', 'published')->get();
+    $testimonials = \Czone\Theme\Testimonials\Models\Testimonial::with('image')->where('status', \Czone\Theme\Testimonials\Models\Testimonial::STATUS_PUBLISHED)->get();
     //var_dump($testimonials->toArray());exit;
 @endphp
 <section class="clearfix">
