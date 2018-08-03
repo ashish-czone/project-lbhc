@@ -78,9 +78,10 @@
 
                     <!-- header-top-second start -->
                     <!-- ================ -->
-                    <div id="google_translate_element" style="position: absolute;"></div>
+
                     <div id="header-top-second"  class="clearfix text-right">
                         <ul class="list-inline">
+                            <li class="list-inline-item"><div id="google_translate_element"></div></li>
                             <li class="list-inline-item"><a class="link-light" href="#"><i class="fa fa-user-md pr-1"></i>Find a Doctor</a></li>
                             <li class="list-inline-item hidden-md-down"><strong class="pl-1">Call Us:</strong> +12 123 123 123</li>
                         </ul>
@@ -186,3 +187,23 @@
     <!-- header end -->
 </div>
 @endsection
+@push('script')
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({pageLanguage: 'en', includedLanguages: 'af,ar,kk,ur',layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+@endpush
+
+@push('style')
+    <style>
+        #google_translate_element img{
+            display: inline;
+        }
+        #google_translate_element a{
+            color: black;
+            text-decoration: none;
+        }
+    </style>
+    @endpush

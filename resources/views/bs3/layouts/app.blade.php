@@ -7,6 +7,7 @@
             $favicon = \Czone\Core\Media\Models\Media::find($faviconId);
         }
 @endphp
+@include('elements.header')
 <!DOCTYPE html>
 <html dir="ltr" lang="zxx">
 
@@ -74,7 +75,7 @@
 
     <!-- Custom css -->
     <link href="{{ asset( theme_url('css/custom.css')) }}" rel="stylesheet">
-
+    @stack('style')
 </head>
 
 <!-- body classes:  -->
@@ -93,7 +94,7 @@
 <!-- ================ -->
 <div class="page-wrapper">
     <!-- header-container start -->
-    @include('elements.header')
+
     @yield('header')
     <!-- header-container end -->
     @yield('content')
@@ -129,12 +130,7 @@
 <script src="{{ asset( theme_url('js/template.js')) }}"></script>
 <!-- Custom Scripts -->
 <script src="{{ asset( theme_url('js/custom.js')) }}"></script>
-<script type="text/javascript">
-    function googleTranslateElementInit() {
-        new google.translate.TranslateElement({pageLanguage: 'en', includedLanguages: 'af,ar,kk,ur'}, 'google_translate_element');
-    }
-</script>
-<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
 <?php $jsIncludes = view()->shared('jsIncludes', []); ?>
 @foreach($jsIncludes  as $key   =>  $value)
     @if(is_array($value))
