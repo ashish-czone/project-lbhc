@@ -1,5 +1,5 @@
 @php
-$banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status', \Czone\Theme\Banners\Models\ThemeBanner::STATUS_PUBLISHED)->get();
+$banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status', \Czone\Theme\Banners\Models\ThemeBanner::PUBLISH_STATUS_PUBLISHED)->get();
 //var_dump($banners->toArray());exit;
 @endphp
 <div class="banner clearfix">
