@@ -1,3 +1,7 @@
+@php
+    /*$doctors = \Czone\Theme\Testimonials\Models\Testimonial::with('image')->where('status', \Czone\Theme\Testimonials\Models\Testimonial::STATUS_PUBLISHED)->get();
+    var_dump($doctors->toArray());exit;*/
+@endphp
 <section class="clearfix">
     <div class="container pv-20">
         <div class="row justify-content-lg-center">
@@ -9,6 +13,7 @@
         </div>
     </div>
     <div class="row grid-space-0">
+
         <div class="col-lg-3 col-md-6">
             <div class="image-box team-member shadow mb-20">
                 <div class="overlay-container overlay-visible">
@@ -24,50 +29,6 @@
                 </div>
             </div>
         </div>
-        <div class="col-lg-3 col-md-6">
-            <div class="image-box team-member shadow mb-20">
-                <div class="overlay-container overlay-visible">
-                    <img src="{{ asset( theme_url('images/medical-team-member-2.jpg'))}}" alt="">
-                    <a href="#" class="overlay-link" title="Jane Doe - CEO"><i class="fa fa-link"></i></a>
-                    <div class="overlay-bottom">
-                        <div class="text">
-                            <h3 class="title">Prof. Jane Doe</h3>
-                            <div class="separator light"></div>
-                            <p class="small margin-clear"><em>Dermatologists‎ <br> Lorem ipsum dolor sit</em></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-            <div class="image-box team-member shadow mb-20">
-                <div class="overlay-container overlay-visible">
-                    <img src="{{ asset( theme_url('images/medical-team-member-3.jpg'))}}" alt="">
-                    <a href="#" class="overlay-link" title="Jane Doe - CEO"><i class="fa fa-link"></i></a>
-                    <div class="overlay-bottom">
-                        <div class="text">
-                            <h3 class="title">Dr. Jane Doe</h3>
-                            <div class="separator light"></div>
-                            <p class="small margin-clear"><em>Gastroenterologists <br> Lorem ipsum dolor sit</em></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="col-lg-3 col-md-6">
-            <div class="image-box team-member shadow mb-20">
-                <div class="overlay-container overlay-visible">
-                    <img src="{{ asset( theme_url('images/medical-team-member-4.jpg'))}}" alt="">
-                    <a href="#" class="overlay-link" title="Jane Doe - CEO"><i class="fa fa-link"></i></a>
-                    <div class="overlay-bottom">
-                        <div class="text">
-                            <h3 class="title">Prof. Jooly Doe</h3>
-                            <div class="separator light"></div>
-                            <p class="small margin-clear"><em>Gynaecologists‎ <br> Lorem ipsum dolor sit</em></p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+
     </div>
 </section>
