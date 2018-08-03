@@ -18,7 +18,7 @@
         <div class="col-lg-3 col-md-6">
             <div class="image-box team-member shadow mb-20">
                 <div class="overlay-container overlay-visible">
-                    <img src="{!! @$doctor->avatar->file?$doctor->avatar->file:asset( theme_url('images/medical-team-member-1.jpg')) !!}" alt="" >
+                    <img src="{!! isset($doctor->avatar->file)?$doctor->avatar->file:asset( theme_url('images/medical-team-member-1.jpg')) !!}" alt="" >
                     <a href="#" class="overlay-link" title="{{$doctor->title}}"><i class="fa fa-link"></i></a>
                     <div class="overlay-bottom">
                         <div class="text">
@@ -26,7 +26,7 @@
                             <div class="separator light"></div>
                             <p class="small margin-clear">
                                 <em>
-                                    {{@$doctor->specialities[0]->title}}
+                                    {{isset($doctor->specialities[0]->title)?$doctor->specialities[0]->title:''}}
                                 </em>
                             </p>
                         </div>
