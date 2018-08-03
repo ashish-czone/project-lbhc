@@ -1,6 +1,6 @@
 @php
-    $doctors = \Czone\HealthCare\Models\Doctor::with('avatar')->get();
-   //var_dump($doctors->toArray());exit;
+    $doctors = \Czone\HealthCare\Models\Doctor::with('avatar')->with('specialities')->get();
+  // var_dump($doctors->toArray());exit;
 @endphp
 <section class="clearfix">
     <div class="container pv-20">
@@ -24,7 +24,11 @@
                         <div class="text">
                             <h3 class="title">{{$doctor->title}}</h3>
                             <div class="separator light"></div>
-                            <p class="small margin-clear"><em>Diabetologists‎</em></p>
+                            <p class="small margin-clear">
+                                <em>
+                                    {{@$doctor->specialities[0]->title}}
+                                </em>
+                            </p>
                         </div>
                     </div>
                 </div>
