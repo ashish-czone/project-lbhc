@@ -122,7 +122,7 @@
 <!-- Count To javascript -->
 <script src="{{ asset( theme_url('plugins/countTo/jquery.countTo.js')) }}"></script>
 <!-- Google Maps javascript -->
-<script src="https://maps.googleapis.com/maps/api/js?key=your_google_map_key"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key={!! config('google.map_api_key') !!}"></script>
 <script src="{{ asset( theme_url('js/google.map.config.js')) }}"></script>
 <!-- Slick carousel javascript -->
 <script src="{{ asset( theme_url('plugins/slick/slick.min.js')) }}"></script>
