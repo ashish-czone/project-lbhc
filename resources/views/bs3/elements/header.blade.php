@@ -119,7 +119,7 @@
                 <div class="col-auto hidden-md-down pl-0 pl-md-1">
                     <!-- header dropdown buttons -->
                     <div class="header-dropdown-buttons">
-                        <a href="page-contact.html" class="btn btn-sm hidden-xs btn-default">Apointment <i class="fa fa-hospital-o pl-1"></i></a>
+                        <a href="page-contact.html" class="btn btn-sm hidden-xs btn-default">Contact Us <i class="fa fa-hospital-o pl-1"></i></a>
                     </div>
                     <!-- header dropdown buttons end -->
                 </div>
