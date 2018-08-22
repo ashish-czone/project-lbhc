@@ -10,14 +10,18 @@
         <br>
         <div class="row grid-space-10">
             @foreach($hospitals as $hospital)
-                <div class="col-md-6 col-lg-3">
-                    <div class="pv-30 ph-20 white-bg feature-box bordered text-center">
-                        <span class="icon default-bg circle"><i class="fa fa-plus-square"></i></span>
-                        <h3>{{$hospital->title}}</h3>
-                        <div class="separator clearfix"></div>
-                       {!! $hospital->description !!}
+
+                    <div class="col-md-6 col-lg-3">
+                        <a href="#">
+                        <div class="pv-30 ph-20 white-bg feature-box bordered text-center">
+                            <span class="icon default-bg circle"><i class="fa fa-plus-square"></i></span>
+                            <h3>{{$hospital->title}}</h3>
+                            <div class="separator clearfix"></div>
+                           {!! $hospital->short_description !!}
+                        </div>
+                        </a>
                     </div>
-                </div>
+
             @endforeach
 
         </div>
