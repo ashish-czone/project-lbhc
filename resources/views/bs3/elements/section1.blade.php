@@ -1,6 +1,6 @@
 @php
     $hospitals = \Czone\HealthCare\Models\Hospital::with('featured')->get();
-  var_dump($hospitals->toArray());exit;
+  //var_dump($hospitals->toArray(), $hospitals[0]->featured->file_thumbnails['SMALL']);exit;
 @endphp
 <section class="pv-30 light-gray-bg clearfix">
     <div class="container">
@@ -14,7 +14,9 @@
                     <div class="col-md-6 col-lg-3">
                         <a href="#">
                         <div class="pv-30 ph-20 white-bg feature-box bordered text-center">
-                            <span class="icon default-bg circle"><i class="fa fa-plus-square"></i></span>
+                            <span class="icon default-bg circle">
+                                <img src="{!! isset($hospital->featured->file_thumbnails['SMALL'])?$hospital->featured->file_thumbnails['SMALL']:'' !!}" alt="" title="" class="rounded-circle">
+                            </span>
                             <div class="separator clearfix"></div>
                            {!! $hospital->short_description !!}
                         </div>
