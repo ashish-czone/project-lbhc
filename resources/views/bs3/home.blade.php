@@ -10,7 +10,7 @@
 
 <!-- section start -->
 <!-- ================ -->
-@include('elements.section1')
+@include('elements.hospitals')
 <!-- section end -->
 
 <!-- section start -->
