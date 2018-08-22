@@ -28,6 +28,7 @@
         </div>
     </div>
 </section>
+
 @include('elements.section2')
 @include('elements.team')
 @include('elements.testimonials')
