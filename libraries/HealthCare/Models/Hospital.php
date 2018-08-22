@@ -10,18 +10,18 @@ use HasMedia;
             'title' => 'required|max:190',
             'address' => 'required',
             'description' => 'required',
-            
+            'short_description' => 'required',
             ];
         
             public $unique = [];
         
-            public static $fulltextColumns = ["title","address","description"];
+            public static $fulltextColumns = ["title","address","description","short_description"];
         
             public $attributes = [];
         
-            public $fillable = ["title","address","description"];
+            public $fillable = ["title","address","description","short_description"];
         
-            public $adminFillable = ["title","address","description"];
+            public $adminFillable = ["title","address","description","short_description"];
         
             public $casts = [
             'title' => 'text',

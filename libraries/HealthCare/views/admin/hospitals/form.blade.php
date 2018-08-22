@@ -13,7 +13,9 @@
                         {!! \BsForm::textarea('address') !!}
         
                         {!! \BsForm::editor('description') !!}
-        
+
+                        {!! \BsForm::editor('short_description') !!}
+
                     @php
             $doctorsModelClass = \Illuminate\Database\Eloquent\Relations\Relation::$morphMap['doctors'];
             $doctorsModel = app($doctorsModelClass);
