@@ -39,7 +39,17 @@
     </div>
 </section>
 
-@include('elements.team')
+<section class="clearfix">
+    <div class="container pv-20">
+        <div class="row justify-content-lg-center">
+            <div class="col-lg-8">
+                {!! \Czone\Theme\Themes\ThemeHelper::themePosition('content') !!}
+            </div>
+        </div>
+    </div>
+</section>
+
+
 @include('elements.testimonials')
 <!-- section end -->
 
