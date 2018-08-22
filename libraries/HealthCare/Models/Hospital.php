@@ -40,7 +40,7 @@ use HasMedia;
                 return $this->belongsToMany($modelClass, 'hospitals_specialities');
         }
         public function featured(){
-            return $this->morphMany(Media::class, 'uploadable')->where('type', 'featured');
+            return $this->morphOne(Media::class, 'uploadable')->where('type', 'featured');
         }
             
         public function images(){

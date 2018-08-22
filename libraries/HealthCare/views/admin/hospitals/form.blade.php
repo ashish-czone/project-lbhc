@@ -34,7 +34,7 @@
                 
         {!! BsForm::fileupload('featured', 'featured', isset($model)?$model->featured:NULL, [
         'id' => 'featured',
-        'multiple' => true,
+        'multiple' => false,
         'alt' => true,
         'initiateVue'   =>  true
         ],
