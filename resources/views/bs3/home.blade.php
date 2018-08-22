@@ -22,14 +22,8 @@
 <section class="section clearfix">
     <div class="container">
         <div class="row">
-            <div class="col-lg-6">
-                @include('elements.news')
-            </div>
-            <div class="col-lg-3">
+            <div class="col-lg-12">
                 @include('elements.departments')
-            </div>
-            <div class="col-lg-3">
-                @include('elements.services')
             </div>
         </div>
     </div>
