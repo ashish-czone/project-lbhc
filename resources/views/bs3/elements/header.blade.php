@@ -23,9 +23,9 @@
 
                     <div id="header-top-second"  class="clearfix text-right">
                         <ul class="list-inline">
-                            <li class="list-inline-item"><div id="google_translate_element"></div></li>
                             <li class="list-inline-item"><a class="link-light" href="mailto:email@domain.com"><i class="fa fa-envelope-o pr-1"></i></a></li>
                             <li class="list-inline-item hidden-md-down"><strong class="pl-1">Call Us:</strong> +12 123 123 123</li>
+                            <li class="list-inline-item"><div id="google_translate_element"></div></li>
                         </ul>
                     </div>
                     <!-- header-top-second end -->
