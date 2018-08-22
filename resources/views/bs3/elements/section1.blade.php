@@ -1,6 +1,6 @@
 <section class="pv-30 light-gray-bg clearfix">
     <div class="container">
-        <h3 class="title logo-font text-center text-default">The Clinic</h3>
+        <h3 class="title logo-font text-center text-default">Partner Hospitals</h3>
         <div class="separator"></div>
         <p class="text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea aut voluptates quia <br> eveniet velit inventore, corporis, rem laboriosam. Ex ipsam nihil, quos dicta atque alias vel sunt. Libero, molestiae quidem?</p>
         <br>
@@ -12,38 +12,6 @@
                     <div class="separator clearfix"></div>
                     <p>Voluptatem ad provident non repudiandae beatae cupiditate amet reiciendis lorem ipsum dolor sit amet, consectetur.</p>
                     <a href="#" class="btn btn-default btn-animated">Read More <i class="fa fa-angle-double-right"></i></a>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-3">
-                <div class="pv-30 ph-20 white-bg feature-box bordered text-center">
-                    <span class="icon default-bg circle"><i class="fa fa-hospital-o"></i></span>
-                    <h3>Apointments</h3>
-                    <div class="separator clearfix"></div>
-                    <p>Iure sequi unde hic. Sapiente quaerat sequi inventore veritatis cumque lorem ipsum dolor sit amet, consectetur.</p>
-                    <a href="#" class="btn btn-default btn-animated">Make An Apointment <i class="pl-1 fa fa-stethoscope"></i></a>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-3">
-                <div class="pv-30 ph-20 default-bg feature-box bordered text-center">
-                    <span class="icon dark-bg circle"><i class="fa fa-phone"></i></span>
-                    <h3>Lorem Ipsum</h3>
-                    <div class="separator clearfix"></div>
-                    <p>Inventore dolores aut laboriosam cum consequuntur delectus sequi lorem ipsum dolor sit amet, consectetur.</p>
-                    <a href="#" class="btn btn-default btn-animated">Let's talk <i class="pl-1 fa fa-phone"></i></a>
-                </div>
-            </div>
-            <div class="col-md-6 col-lg-3">
-                <div class="pv-30 ph-20 white-bg feature-box bordered text-center">
-                    <span class="icon default-bg circle"><i class="fa fa-clock-o"></i></span>
-                    <h3>Opening Hours</h3>
-                    <div class="separator-2 mt-20 clearfix"></div>
-                    <ul class="list-unstyled small list-icons text-left">
-                        <li><strong class="text-default">Monday - Friday</strong> <span class="pull-right">8.00 - 18.00</span></li>
-                        <li><strong class="text-default">Saturday</strong> <span class="pull-right">9.00 - 16.30</span></li>
-                        <li><strong class="text-default">Sunday</strong> <span class="pull-right">9.30 - 16.00</span></li>
-                    </ul>
-                    <div class="separator-3 mt-20 clearfix"></div>
-                    <p class="small text-default">Lorem ipsum dolor sit amet, consectetur.</p>
                 </div>
             </div>
         </div>
