@@ -1,3 +1,6 @@
+@php
+    $specialities = \Czone\HealthCare\Models\Speciality::orderBy('title')->take(5)->get();
+@endphp
 <section class="section dark-bg clearfix">
     <div class="container">
         <div class="row">
@@ -7,11 +10,9 @@
                         <div class="col-md-8">
                             <h1 class="title"><i class="fa fa-user-md pr-10"></i>Find A Doctor</h1>
                             <ul class="list-inline">
-                                <li class="list-inline-item"><i class="fa fa-circle text-default"></i> <a href="#" class="link-light">Cardiologists‎</a></li>
-                                <li class="list-inline-item"><i class="fa fa-circle text-default"></i> <a href="#" class="link-light">Dermatologists‎</a></li>
-                                <li class="list-inline-item"><i class="fa fa-circle text-default"></i> <a href="#" class="link-light">Diabetologists‎</a></li>
-                                <li class="list-inline-item"><i class="fa fa-circle text-default"></i> <a href="#" class="link-light">Gastroenterologists</a></li>
-                                <li class="list-inline-item"><i class="fa fa-circle text-default"></i> <a href="#" class="link-light">Gynaecologists‎</a></li>
+                                @foreach($specialities as $speciality)
+                                <li class="list-inline-item"><i class="fa fa-circle text-default"></i> <a href="#" class="link-light">{{$speciality->title}}</a></li>
+                                @endforeach
                             </ul>
                         </div>
                         <div class="col-md-4">
