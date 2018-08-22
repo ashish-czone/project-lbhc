@@ -12,7 +12,7 @@
                     <!-- header-top-first start -->
                     <!-- ================ -->
                     <div class="header-top-first clearfix">
-                        {{config('app.name')}}
+                        <div class="pt-2">{{config('app.name')}}</div>
                     </div>
                     <!-- header-top-first end -->
                 </div>
