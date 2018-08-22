@@ -1,5 +1,5 @@
 @php
-    $hospitals = \Czone\HealthCare\Models\Hospital::with('featured')->get();
+    $hospitals = \Czone\HealthCare\Models\Hospital::with('featured')->take(100)->get();
   //var_dump($hospitals->toArray(), $hospitals[0]->featured->file_thumbnails['SMALL']);exit;
 @endphp
 <section class="pv-30 light-gray-bg clearfix">
