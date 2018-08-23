@@ -11,7 +11,7 @@
                             <h2 class="mt-4">Waste no more time</h2>
                         </div>
                         <div class="col-md-4">
-                            <p class="mt-3"><a href="#" class="btn btn-animated btn-lg btn-gray-transparent">Contact Us<i class="fa fa-contao pl-20"></i></a></p>
+                            <p class="mt-3"><a href="#" class="btn btn-animated btn-lg btn-gray-transparent">Contact Us<i class="fa fa-angle-double-right pl-20"></i></a></p>
                         </div>
                     </div>
                 </div>
