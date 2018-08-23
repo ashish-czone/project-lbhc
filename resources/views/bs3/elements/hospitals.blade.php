@@ -32,7 +32,6 @@
 
 @push('script')
 <script>
-
     $(function () {
         $('.hospital_block_slick_carousel').slick({
             dots: false,
