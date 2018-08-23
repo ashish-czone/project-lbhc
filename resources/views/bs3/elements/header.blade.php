@@ -50,7 +50,7 @@
                 <div class="col-md-auto hidden-md-down pl-3">
                     <!-- header-first start -->
                     <!-- ================ -->
-                    <div class="header-first clearfix">
+                    <div class="header-first pt-1 clearfix">
 
                         <!-- logo -->
                         <div id="logo" class="logo">
@@ -62,9 +62,7 @@
                         </div>
 
                         <!-- name-and-slogan -->
-                        <div class="site-slogan">
-
-                        </div>
+                        <div class="site-slogan">{{config('app.site_slogan')}}</div>
 
                     </div>
                     <!-- header-first end -->
