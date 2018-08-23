@@ -104,7 +104,7 @@
 
                                 <div class="collapse navbar-collapse" id="navbar-collapse-1">
                                     <!-- main-menu -->
-                                        @include('elements.topmenu')
+                                        {!! \Czone\Theme\Themes\ThemeHelper::themePosition('top_menu') !!}
                                     <!-- main-menu end -->
                                 </div>
                             </nav>
