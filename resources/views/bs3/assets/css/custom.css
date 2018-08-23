@@ -2,12 +2,14 @@
  * Version: 2.1
  * File Description: Place here your custom CSS styles
  */
-
-
 .header .navbar-nav li .nav-link{
     font-size: 15px;
 }
-
 #logo, #logo-footer{
     max-width: 150px;
+}
+.header-top-text{
+    font-size: 22px;
+    text-transform: uppercase;
+    font-family: Courier, Arial;
 }

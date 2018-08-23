@@ -7,12 +7,12 @@
     <!-- ================ -->
     <div class="header-top colored">
         <div class="container">
-            <div class="row">
+            <div class="row align-items-center">
                 <div class="col-2 col-md-5">
                     <!-- header-top-first start -->
                     <!-- ================ -->
-                    <div class="header-top-first clearfix">
-                        <div class="pt-2">{{config('app.name')}}</div>
+                    <div class="header-top-first header-top-text clearfix">
+                        {{config('app.name')}}
                     </div>
                     <!-- header-top-first end -->
                 </div>
