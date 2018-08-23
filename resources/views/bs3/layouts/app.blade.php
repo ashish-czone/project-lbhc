@@ -75,6 +75,9 @@
 
     <!-- Custom css -->
     <link href="{{ asset( theme_url('css/custom.css')) }}" rel="stylesheet">
+
+    <link href="{{ asset( theme_url('css/jquery.owl.carousel.css')) }}" rel="stylesheet" type="text/css" media="all">
+
     @stack('style')
 </head>
 
@@ -130,6 +133,8 @@
 <script src="{{ asset( theme_url('js/template.js')) }}"></script>
 <!-- Custom Scripts -->
 <script src="{{ asset( theme_url('js/custom.js')) }}"></script>
+
+<script src="{{ asset( theme_url('js/jquery.owl.carousel.min.js')) }}"></script>
 
 <?php $jsIncludes = view()->shared('jsIncludes', []); ?>
 @foreach($jsIncludes  as $key   =>  $value)
