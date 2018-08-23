@@ -74,7 +74,7 @@ $banners = \Czone\Theme\Banners\Models\ThemeBanner::with('image')->where('status
                     @endforeach
 
                 </ul>
-                <div class="tp-bannertimer"></div>
+                <!--<div class="tp-bannertimer"></div>-->
             </div>
         </div>
         <!-- slider revolution end -->
