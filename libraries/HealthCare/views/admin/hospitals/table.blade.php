@@ -14,7 +14,7 @@
 
                             <th>Title</th>
                             <th>Address</th>
-                            <th>Description</th>
+                            <th>Short Description</th>
             
                 <th>Actions</th>
         </tr>
@@ -27,7 +27,7 @@
             
                                         <td>{{$record->address}}</td>
             
-                                        <td>{{$record->description}}</td>
+                                        <td>{!! $record->short_description !!}</td>
             
             
             <td>
