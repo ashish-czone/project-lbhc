@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * Created by PhpStorm.
+ * User: admin1
+ * Date: 23/8/18
+ * Time: 5:53 PM
+ */
+namespace Czone\HealthCare\Controllers;
+
+use Illuminate\Routing\Controller;
+class DoctorsController extends Controller
+{
+
+    protected function userSearch(){
+        $term = \Request::input('term');
+
+        $sortBy = \Request::input('sortBy', 'created_at');
+        $sortDir = \Request::input('sortDir', 'DESC');
+
+        dd('sds');
+    }
+}
