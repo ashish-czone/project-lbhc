@@ -5,13 +5,13 @@
 <div class="separator-2"></div>
 <!-- accordion start -->
 <!-- ================ -->
-<div class="collapse-style-2 mb-4" id="accordion-2" role="tablist" aria-multiselectable="true">
+<div class="collapse-style-2 mb-4" id="accordion" role="tablist" aria-multiselectable="true">
 
     @foreach($specialities as $key=>$speciality)
     <div class="card">
         <div class="card-header" role="tab" id="heading-{{$key}}">
             <h4 class="mb-0">
-                <a data-toggle="collapse" data-parent="#accordion-2" href="#collapseOne--{{$key}}" aria-expanded="true" aria-controls="collapseOne--{{$key}}" class="{{$key==0?'':'collapsed'}}">
+                <a data-toggle="collapse" data-parent="#accordion" href="#collapseOne--{{$key}}" aria-expanded="true" aria-controls="collapseOne--{{$key}}" class="{{$key==0?'':'collapsed'}}">
                     <i class="fa fa-eye pr-10"></i>{{$speciality->title}}
                 </a>
             </h4>
