@@ -5,7 +5,7 @@
 <ul class="navbar-nav ml-xl-auto">
     @foreach($menu->menuItems as $item)
         <li class="nav-item dropdown">
-            <a href="{!! Route::has($item->route)?route($item->route, \Czone\Theme\Menus\MenuHelper::getRouteParamsForType($item)):(strpos($item->route, 'http')?$item->route:url('/'.$item->route)) !!}" class="nav-link @if(!$item->children->isEmpty()) dropdown-toggle @endif" id="fifth-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">{{$item->title}}</a>
+            <a href="{!! Route::has($item->route)?route($item->route, \Czone\Theme\Menus\MenuHelper::getRouteParamsForType($item)):(strpos($item->route, 'http')?$item->route:url('/'.$item->route)) !!}" class="nav-link @if(!$item->children->isEmpty()) dropdown-toggle @endif" id="fifth-dropdown" @if($item->children->isNotEmpty()) data-toggle="dropdown" @endif aria-haspopup="true" aria-expanded="false">{{$item->title}}</a>
             @if(!$item->children->isEmpty())
                 <ul class="dropdown-menu" aria-labelledby="fifth-dropdown">
                     @foreach($item->children as $child)
