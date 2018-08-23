@@ -13,7 +13,7 @@
             @foreach($hospitals as $hospital)
                 <div class="col-md-6 col-lg-3">
                     <a href="#">
-                    <div class="pv-30 ph-20 white-bg feature-box bordered text-center">
+                    <div class="pv-30 ph-20 white-bg feature-box bordered text-center" style="width: 278px;">
                         <span class="icon default-bg circle">
                             <img src="{!! isset($hospital->featured->file_thumbnails['SMALL'])?$hospital->featured->file_thumbnails['SMALL']:'' !!}" alt="" title="" class="rounded-circle">
                         </span>
