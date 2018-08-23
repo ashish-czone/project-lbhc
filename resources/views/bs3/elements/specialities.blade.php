@@ -1,7 +1,7 @@
 @php
     $specialities = \Czone\HealthCare\Models\Speciality::orderBy('title')->take(8)->get();
 @endphp
-<h3 class="mt-4">Our <span class="text-default">Departments</span></h3>
+<h3 class="mt-4">Our <span class="text-default">Specialities</span></h3>
 <div class="separator-2"></div>
 <!-- accordion start -->
 <!-- ================ -->

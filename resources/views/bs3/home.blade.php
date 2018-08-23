@@ -23,7 +23,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12">
-                @include('elements.departments')
+                @include('elements.specialities')
             </div>
         </div>
     </div>
