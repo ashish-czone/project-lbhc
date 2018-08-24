@@ -23,9 +23,10 @@ class DoctorsController extends Controller
         //return view('catalog::products.search_results', compact('products'));
 
         $doctors = Doctor::with('avatar')
+            ->with('specialities')
             ->orderBy($sortBy, $sortDir)
             ->paginate();
-        //var_dump($doctors[0]->avatar->toArray(), $doctors->toArray());exit;
+        //var_dump($doctors[0]->specialities->toArray(), $doctors->toArray());exit;
 
         return view('HealthCare::doctors.index', compact('doctors'));
     }

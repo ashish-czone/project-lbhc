@@ -70,10 +70,13 @@
                                                 <a href="shop-product.html">{{$doctor->title}}</a>
                                             </h3>
                                             <p><a href="#">{{$doctor->degree}}</a></p>
+                                            @if($doctor->specialities->isNotEmpty())
                                             <p>
-                                                <a href="#" class="btn-sm-link">Specilities1</a>
-                                                <a href="#" class="btn-sm-link">VSpecilities2</a>
+                                                @foreach($doctor->specialities as $speciality)
+                                                    <a href="#" class="btn-sm-link">{{$speciality->title}}</a>
+                                                @endforeach
                                             </p>
+                                            @endif
                                             <p>{!! $doctor->description !!}</p>
                                         </div>
                                     </div>
