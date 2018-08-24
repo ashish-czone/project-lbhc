@@ -9,36 +9,19 @@
             <!-- filters start -->
             <div class="sorting-filters text-center mb-20 d-flex justify-content-center">
                 {!! BsForm::open(['url' => Request::fullUrl(), 'class' => 'form-inline', 'model' => \Request::all()]) !!}
-                    <div class="form-group">
-                        <label>Title</label>
-                        <input name="filters[title]" type="text" class="form-control">
-                    </div>
 
-                    <div class="form-group  ml-1">
-                        <label>Specialities</label>
-                        <select class="form-control">
-                            <option selected="selected">Smartphones</option>
-                            <option>Tablets</option>
-                            <option>Smart Watches</option>
-                            <option>Desktops</option>
-                            <option>Software</option>
-                            <option>Accessories</option>
-                        </select>
-                    </div>
+                    {!! BsForm::text("filters[title]", 'Title') !!}
+
+                    {!! BsForm::select("filters[specialities][title][]", 'Specialities', \Czone\HealthCare\Models\Speciality::pluck('title', 'title'), null, ['placeholder' => 'Select', 'multiple' => 1]) !!}
+
+                    {!! BsForm::select("filters[specialities][title][]", 'Hospitals', \Czone\HealthCare\Models\Hospital::pluck('title', 'title'), null, ['placeholder' => 'Select', 'multiple' => 1]) !!}
+
+                    {!! BsForm::hidden('page', 1) !!}
+                    {!! BsForm::submit('Search', ['class' => 'btn btn-default ml-2']) !!}
+
                     <div class="form-group ml-1">
-                        <label>Doctors</label>
-                        <select class="form-control">
-                            <option selected="selected">Smartphones</option>
-                            <option>Tablets</option>
-                            <option>Smart Watches</option>
-                            <option>Desktops</option>
-                            <option>Software</option>
-                            <option>Accessories</option>
-                        </select>
-                    </div>
-                    <div class="form-group ml-1">
-                        {!! BsForm::hidden('page', 1) !!}
-                        {!! BsForm::submit('Search', ['class' => 'btn btn-default']) !!}
+
+
                     </div>
                 {!! BsForm::close() !!}
             </div>
