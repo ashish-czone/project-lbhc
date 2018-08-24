@@ -26,6 +26,7 @@ class DoctorsController extends Controller
             ->with('specialities')
             ->orderBy($sortBy, $sortDir)
             ->paginate();
+        //dd($doctors);
         //var_dump($doctors[0]->specialities->toArray(), $doctors->toArray());exit;
 
         return view('HealthCare::doctors.index', compact('doctors'));
