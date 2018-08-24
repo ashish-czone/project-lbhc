@@ -12,7 +12,7 @@ use Illuminate\Routing\Controller;
 class DoctorsController extends Controller
 {
 
-    protected function userSearch(){
+    protected function searchDoctors(){
         $term = \Request::input('term');
 
         $sortBy = \Request::input('sortBy', 'created_at');

@@ -2,6 +2,6 @@
 
 Route::group(['prefix' => ''], function (){
 
-    Route::get('/find-a-doctor', ['uses' => \Czone\HealthCare\Controllers\DoctorsController::class.'@userSearch']);
+    Route::get('/find-a-doctor', ['uses' => \Czone\HealthCare\Controllers\DoctorsController::class.'@searchDoctors']);
 
 });
