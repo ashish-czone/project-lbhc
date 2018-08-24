@@ -2,6 +2,8 @@
 
 Route::group(['prefix' => '', 'middleware' => ['web', \Igaster\LaravelTheme\Middleware\setTheme::class.':bs3']], function (){
 
-    Route::get('/find-a-doctor', ['uses' => \Czone\HealthCare\Controllers\DoctorsController::class.'@searchDoctors']);
+    Route::get('/specialities', ['uses' => \Czone\HealthCare\Controllers\SpecialitiesController::class.'@index']);
+    Route::get('/hospitals', ['uses' => \Czone\HealthCare\Controllers\HospitalsController::class.'@index']);
+    Route::get('/find-a-doctor', ['uses' => \Czone\HealthCare\Controllers\DoctorsController::class.'@index']);
 
 });

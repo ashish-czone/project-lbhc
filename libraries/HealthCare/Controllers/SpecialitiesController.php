@@ -1,0 +1,29 @@
+<?php
+/**
+ * Created by PhpStorm.
+ * User: admin1
+ * Date: 24/8/18
+ * Time: 12:16 PM
+ */
+
+namespace Czone\HealthCare\Controllers;
+
+use Illuminate\Routing\Controller;
+class SpecialitiesController extends Controller
+{
+
+    protected function index(){
+        $term = \Request::input('term');
+
+        $sortBy = \Request::input('sortBy', 'created_at');
+        $sortDir = \Request::input('sortDir', 'DESC');
+
+        //dd('sds');
+        //return view('catalog::products.search_results', compact('products'));
+
+        $specialities = '';
+
+        return view('HealthCare::specialities.index', compact('specialities'));
+    }
+
+}

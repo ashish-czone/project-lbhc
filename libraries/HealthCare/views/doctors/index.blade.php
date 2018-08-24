@@ -1,5 +1,5 @@
 @extends('layouts.app')
 @section('content')
 
-<div>This is search doctor page</div>
+<div>This is doctors page</div>
 @endsection
