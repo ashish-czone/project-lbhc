@@ -24,6 +24,7 @@ class DoctorsController extends Controller
 
         $doctors = Doctor::with('avatar')
             ->with('specialities')
+            ->applyFilters(\Request::input('filters', []))
             ->orderBy($sortBy, $sortDir)
             ->paginate();
         //dd($doctors);
