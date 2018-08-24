@@ -18,6 +18,9 @@ class DoctorsController extends Controller
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
 
-        dd('sds');
+        //dd('sds');
+
+        //return view('catalog::products.search_results', compact('products'));
+        return view('home');
     }
 }
