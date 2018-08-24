@@ -17,7 +17,7 @@
                         </div>
                         <div class="col-md-4">
                             <br>
-                            <p><a href="#" class="btn btn-lg btn-default btn-animated">More Specialties<i class="fa fa-search pl-20"></i></a></p>
+                            <p><a href="{{url('/specialities')}}" class="btn btn-lg btn-default btn-animated">More Specialties<i class="fa fa-search pl-20"></i></a></p>
                         </div>
                     </div>
                 </div>
