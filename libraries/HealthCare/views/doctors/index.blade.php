@@ -56,29 +56,30 @@
                     <!-- Tab panes -->
                     <div class="tab-content clear-style">
                         <div class="tab-pane active show" id="pill-1">
+                            @foreach($doctors as $doctor)
                             <div class="listing-item mb-20">
                                 <div class="row grid-space-0">
                                     <div class="col-md-6 col-lg-4 col-xl-3">
                                         <div class="overlay-container">
-                                            <img src="images/product-1.jpg" alt="">
-                                            <a class="overlay-link" href="shop-product.html"><i class="fa fa-plus"></i></a>
-                                            <span class="badge">30% OFF</span>
+                                            <img src="{!! isset($doctor->avatar->file_thumbnails['LARGE'])?$doctor->avatar->file_thumbnails['LARGE']:'' !!}" alt="">
                                         </div>
                                     </div>
                                     <div class="col-md-6 col-lg-8 col-xl-9">
                                         <div class="body">
                                             <h3 class="margin-clear">
-                                                <a href="shop-product.html">Consectetur adipisicing elit</a>
+                                                <a href="shop-product.html">{{$doctor->title}}</a>
                                             </h3>
+                                            <p><a href="#">{{$doctor->degree}}</a></p>
                                             <p>
                                                 <a href="#" class="btn-sm-link">Specilities1</a>
                                                 <a href="#" class="btn-sm-link">VSpecilities2</a>
                                             </p>
-                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quas inventore modi. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus, cum repellat nisi quaerat mollitia reiciendis totam repellendus dicta id dolorem voluptate debitis molestias molestiae asperiores, odit magni vitae placeat optio.</p>
+                                            <p>{!! $doctor->description !!}</p>
                                         </div>
                                     </div>
                                 </div>
                             </div>
+                            @endforeach
                         </div>
                     </div>
                     <!-- pills end -->

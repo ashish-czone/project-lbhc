@@ -8,6 +8,7 @@
  */
 namespace Czone\HealthCare\Controllers;
 
+use Czone\HealthCare\Models\Doctor;
 use Illuminate\Routing\Controller;
 class DoctorsController extends Controller
 {
@@ -21,7 +22,10 @@ class DoctorsController extends Controller
         //dd('sds');
         //return view('catalog::products.search_results', compact('products'));
 
-        $doctors = '';
+        $doctors = Doctor::with('avatar')
+            ->orderBy($sortBy, $sortDir)
+            ->paginate();
+        //var_dump($doctors[0]->avatar->toArray(), $doctors->toArray());exit;
 
         return view('HealthCare::doctors.index', compact('doctors'));
     }
