@@ -19,8 +19,10 @@ class DoctorsController extends Controller
         $sortDir = \Request::input('sortDir', 'DESC');
 
         //dd('sds');
-
         //return view('catalog::products.search_results', compact('products'));
-        return view('home');
+
+        $doctors = '';
+
+        return view('HealthCare::doctors.index', compact('doctors'));
     }
 }
