@@ -8,10 +8,10 @@
         <div class="container-fluid">
             <!-- filters start -->
             <div class="sorting-filters text-center mb-20 d-flex justify-content-center">
-                <form class="form-inline">
+                {!! BsForm::open(['url' => Request::fullUrl(), 'class' => 'form-inline', 'model' => \Request::all()]) !!}
                     <div class="form-group">
                         <label>Title</label>
-                        <input type="text" class="form-control">
+                        <input name="filters[title]" type="text" class="form-control">
                     </div>
 
                     <div class="form-group  ml-1">
@@ -37,9 +37,10 @@
                         </select>
                     </div>
                     <div class="form-group ml-1">
-                        <a href="#" class="btn btn-default">Submit</a>
+                        {!! BsForm::hidden('page', 1) !!}
+                        {!! BsForm::submit('Search', ['class' => 'btn btn-default']) !!}
                     </div>
-                </form>
+                {!! BsForm::close() !!}
             </div>
             <!-- filters end -->
         </div>
