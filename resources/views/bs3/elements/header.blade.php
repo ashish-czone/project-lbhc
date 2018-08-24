@@ -92,9 +92,7 @@
                                     </div>
 
                                     <!-- name-and-slogan -->
-                                    <div class="site-slogan">
-
-                                    </div>
+                                    <div class="site-slogan">{{config('app.site_slogan')}}</div>
 
                                 </div>
 
