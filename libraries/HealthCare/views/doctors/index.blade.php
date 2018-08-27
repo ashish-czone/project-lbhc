@@ -14,7 +14,7 @@
 
                     {!! BsForm::select("filters[specialities][title][]", 'Specialities', \Czone\HealthCare\Models\Speciality::pluck('title', 'title'), null, ['placeholder' => 'Select', 'multiple' => 1]) !!}
 
-                    {!! BsForm::select("filters[specialities][title][]", 'Hospitals', \Czone\HealthCare\Models\Hospital::pluck('title', 'title'), null, ['placeholder' => 'Select', 'multiple' => 1]) !!}
+                    {!! BsForm::select("filters[hospitals][title][]", 'Hospitals', \Czone\HealthCare\Models\Hospital::pluck('title', 'title'), null, ['placeholder' => 'Select', 'multiple' => 1]) !!}
 
                     {!! BsForm::hidden('page', 1) !!}
                     {!! BsForm::submit('Search', ['class' => 'btn btn-default ml-2']) !!}

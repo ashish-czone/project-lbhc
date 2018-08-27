@@ -15,6 +15,7 @@ class DoctorsController extends Controller
 
     protected function index(){
 
+        //dd(\Request::input('filters', []));
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
         $doctors = Doctor::with('avatar')
