@@ -32,8 +32,8 @@ class SpecialitiesController extends Controller
             ->where('slug', $slug)
             ->firstOrFail();
         ;
-        dd($speciality);
-        return view('HealthCare::specialities.index', compact('speciality'));
+        //dd($speciality);
+        return view('HealthCare::specialities.detail', compact('speciality'));
 
     }
 
