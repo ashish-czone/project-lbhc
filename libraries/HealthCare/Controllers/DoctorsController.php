@@ -32,4 +32,13 @@ class DoctorsController extends Controller
 
         return view('HealthCare::doctors.index', compact('doctors'));
     }
+
+    protected function profile($id){
+
+        $doctor = Doctor::with('avatar')
+            ->with('specialities')
+            ->where('id', $id)
+            ->firstOrFail();
+        return view('HealthCare::doctors.profile', compact('doctor'));
+    }
 }

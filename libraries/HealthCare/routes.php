@@ -6,4 +6,6 @@ Route::group(['prefix' => '', 'middleware' => ['web', \Igaster\LaravelTheme\Midd
     Route::get('/hospitals', ['uses' => \Czone\HealthCare\Controllers\HospitalsController::class.'@index']);
     Route::get('/find-a-doctor', ['uses' => \Czone\HealthCare\Controllers\DoctorsController::class.'@index']);
 
+    Route::get('/doctor/{id}', ['uses' => \Czone\HealthCare\Controllers\DoctorsController::class.'@profile']);
+
 });
