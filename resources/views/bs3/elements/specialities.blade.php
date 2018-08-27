@@ -19,7 +19,7 @@
         <div id="collapseOne-{{$key}}" class="panel-collapse collapse {{$key==0?'show':''}}" role="tabpanel" aria-labelledby="heading-{{$key}}">
             <div class="card-block bordered p-15">
                 {!! $speciality->short_description !!}
-                <a href="#">Read More<i class="fa fa-long-arrow-right pl-1"></i></a>
+                <a href="{{route('speciality.detail', [$speciality->slug])}}">Read More<i class="fa fa-long-arrow-right pl-1"></i></a>
             </div>
         </div>
     </div>
