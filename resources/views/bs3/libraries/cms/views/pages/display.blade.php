@@ -21,14 +21,12 @@
 
                 <section class="content">
                     <div class="container">
-                        <div class="row">
-                            <div id="page-header">
-                                <h1 id="page-title">{{$page->title}}</h1>
-                            </div>
-                            <div id="col-main" class="col-md-24 normal-page clearfix">
-                                <div class="page about-us ">
-                                    {!! $page->description !!}
-                                </div>
+                        <div id="page-header">
+                            <h1 id="page-title">{{$page->title}}</h1>
+                        </div>
+                        <div id="col-main" class="col-md-24 normal-page clearfix">
+                            <div class="page about-us ">
+                                {!! $page->description !!}
                             </div>
                         </div>
                     </div>
