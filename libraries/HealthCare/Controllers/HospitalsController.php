@@ -29,6 +29,7 @@ class HospitalsController extends Controller
             ->orderBy($sortBy, $sortDir)
             ->paginate()
         ;
+        //var_dump(@$hospital->images[0]);exit;
         //dd($hospital, $hospitals);
         return view('HealthCare::hospitals.index', compact('hospital', 'hospitals'));
     }

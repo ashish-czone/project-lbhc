@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('content')
 
-
+ @if(@$hospital->images[0])
     <div class="pv-40 banner light-gray-bg">
         <div class="container clearfix">
 
@@ -16,10 +16,11 @@
                         <ul class="slides">
                             <!-- slide 1 start -->
                             <!-- ================ -->
+                            @foreach($hospital->images as $image)
                             <li class="text-center" data-transition="slidehorizontal" data-slotamount="default" data-masterspeed="default" data-title="">
 
                                 <!-- main image -->
-                                <img src="images/portfolio-item-banner-1.jpg" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover" class="rev-slidebg">
+                                <img src="{!! $image->image->file !!}" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover" class="rev-slidebg">
 
                                 <!-- Transparent Background -->
                                 <div class="tp-caption dark-translucent-bg"
@@ -71,6 +72,7 @@
                                 </div>
 
                             </li>
+                            @endforeach
                             <!-- slide 1 end -->
 
                         </ul>
@@ -84,6 +86,8 @@
 
         </div>
     </div>
+ @endif
+
 
 
   <section class="main-container padding-ver-clear">
