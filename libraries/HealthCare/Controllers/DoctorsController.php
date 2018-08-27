@@ -22,7 +22,7 @@ class DoctorsController extends Controller
             ->with('specialities')
             ->applyFilters(\Request::input('filters', []))
             ->orderBy($sortBy, $sortDir)
-            ->paginate(2)
+            ->paginate()
         ;
         //dd($doctors);
         return view('HealthCare::doctors.index', compact('doctors'));
