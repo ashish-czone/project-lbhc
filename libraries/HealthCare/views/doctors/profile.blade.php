@@ -19,45 +19,18 @@
                         <div class="col-lg-4">
                             <!-- pills start -->
                             <!-- ================ -->
-                            <!-- Nav tabs -->
-                            <ul class="nav nav-pills">
-                                <li class="nav-item"><a class="nav-link active" href="#pill-1" data-toggle="tab" title="images"><i class="fa fa-camera pr-1"></i> Photo</a></li>
-                                <li class="nav-item"><a class="nav-link" href="#pill-2" data-toggle="tab" title="video"><i class="fa fa-video-camera pr-1"></i> Video</a></li>
-                            </ul>
-                            <!-- Tab panes -->
-                            <div class="tab-content clear-style">
-                                <div class="tab-pane active" id="pill-1">
-                                    <div class="slick-carousel content-slider-with-large-controls slick-initialized slick-slider slick-dotted"><button type="button" class="slick-prev slick-arrow" style="">Prev</button>
-                                        <div class="slick-list draggable"><div class="slick-track" style="opacity: 1; width: 1740px; transform: translate3d(-348px, 0px, 0px);"><div class="overlay-container overlay-visible slick-slide slick-cloned" data-slick-index="-1" aria-hidden="true" tabindex="-1" style="width: 348px;">
-                                                    <img src="images/product-1-2.jpg" alt="">
-                                                    <a href="images/product-1-2.jpg" class="slick-carousel--popup-img overlay-link" title="image title" tabindex="-1"><i class="fa fa-plus"></i></a>
-                                                </div><div class="overlay-container overlay-visible slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" tabindex="0" role="tabpanel" id="slick-slide00" aria-describedby="slick-slide-control00" style="width: 348px;">
-                                                    <img src="images/product-1.jpg" alt="">
-                                                    <a href="images/product-1.jpg" class="slick-carousel--popup-img overlay-link" title="image title" tabindex="0"><i class="fa fa-plus"></i></a>
-                                                </div><div class="overlay-container overlay-visible slick-slide" data-slick-index="1" aria-hidden="true" tabindex="-1" role="tabpanel" id="slick-slide01" aria-describedby="slick-slide-control01" style="width: 348px;">
-                                                    <img src="images/product-1-2.jpg" alt="">
-                                                    <a href="images/product-1-2.jpg" class="slick-carousel--popup-img overlay-link" title="image title" tabindex="-1"><i class="fa fa-plus"></i></a>
-                                                </div><div class="overlay-container overlay-visible slick-slide slick-cloned" data-slick-index="2" aria-hidden="true" tabindex="-1" style="width: 348px;">
-                                                    <img src="images/product-1.jpg" alt="">
-                                                    <a href="images/product-1.jpg" class="slick-carousel--popup-img overlay-link" title="image title" tabindex="-1"><i class="fa fa-plus"></i></a>
-                                                </div><div class="overlay-container overlay-visible slick-slide slick-cloned" data-slick-index="3" aria-hidden="true" tabindex="-1" style="width: 348px;">
-                                                    <img src="images/product-1-2.jpg" alt="">
-                                                    <a href="images/product-1-2.jpg" class="slick-carousel--popup-img overlay-link" title="image title" tabindex="-1"><i class="fa fa-plus"></i></a>
-                                                </div></div></div>
-
-                                        <button type="button" class="slick-next slick-arrow" style="">Next</button><ul class="slick-dots" style="" role="tablist"><li class="slick-active" role="presentation"><button type="button" role="tab" id="slick-slide-control00" aria-controls="slick-slide00" aria-label="1 of 2" tabindex="0" aria-selected="true">1</button></li><li role="presentation"><button type="button" role="tab" id="slick-slide-control01" aria-controls="slick-slide01" aria-label="2 of 2" tabindex="-1">2</button></li></ul></div>
-                                </div>
-                                <div class="tab-pane" id="pill-2">
+                            <div class="clear-style">
+                                <div class="tab-pane">
                                     <div class="overlay-container">
-                                        <img src="images/page-about-2.jpg" alt="">
-                                        <a class="overlay-link" href="#"><i class="fa fa-link"></i></a>
+                                        <img src="{!! isset($doctor->avatar->file_thumbnails['LARGE'])?$doctor->avatar->file_thumbnails['LARGE']:'' !!}" alt="">
+                                        <span>{{$doctor->degree}}</span>
                                     </div>
                                 </div>
                             </div>
                             <!-- pills end -->
                         </div>
-                        <div class="col-lg-8 pv-30">
-                            <h2 class="mt-4">Description</h2>
+                        <div class="col-lg-8">
+                            <h2>Description</h2>
                             <p>{!! $doctor->description !!}</p>
                             <hr class="mb-10">
                             @if($doctor->specialities->isNotEmpty())
