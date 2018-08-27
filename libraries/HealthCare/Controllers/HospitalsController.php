@@ -19,13 +19,18 @@ class HospitalsController extends Controller
         $sortDir = \Request::input('sortDir', 'DESC');
 
         $hospitals = Hospital::with('featured')
-            ->with('images')
             ->orderBy($sortBy, $sortDir)
             ->paginate()
         ;
-        //var_dump($hospitals->toARray(), $slug);exit;
+
+        $query = Hospital::with('images')
+            ->orderBy($sortBy, $sortDir)
+        ;
+        if($slug){
+            $query->where('slug', $slug);
+        }
+        $hospital = $query->firstOrFail();
         //dd($hospitals);
-        //var_dump($hospitals);exit;
-        return view('HealthCare::hospitals.index', compact('hospitals'));
+        return view('HealthCare::hospitals.index', compact('hospitals', 'hospital'));
     }
 }
