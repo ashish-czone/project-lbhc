@@ -8,21 +8,23 @@
 
 namespace Czone\HealthCare\Controllers;
 
+use Czone\HealthCare\Models\Hospital;
 use Illuminate\Routing\Controller;
 class HospitalsController extends Controller
 {
 
     protected function index(){
-        $term = \Request::input('term');
 
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
 
-        //dd('sds');
-        //return view('catalog::products.search_results', compact('products'));
-
-        $hospitals = '';
-
+        $hospitals = Hospital::with('featured')
+            ->with('images')
+            ->orderBy($sortBy, $sortDir)
+            ->paginate()
+        ;
+        //dd($hospitals);
+        //var_dump($hospitals);exit;
         return view('HealthCare::hospitals.index', compact('hospitals'));
     }
 }
