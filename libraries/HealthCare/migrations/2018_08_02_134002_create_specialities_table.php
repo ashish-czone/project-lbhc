@@ -22,6 +22,8 @@ class CreateSpecialitiesTable extends Migration
             $table->string('slug', 190);
                                                 $table->text('description')
                                     ;
+            $table->text('short_description')
+            ;
         
 
         });
