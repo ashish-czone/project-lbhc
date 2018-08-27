@@ -10,8 +10,8 @@
 
                         {!! \BsForm::text('title') !!}
                         {!! \BsForm::text('slug') !!}
-        
                         {!! \BsForm::editor('description') !!}
+                        {!! \BsForm::editor('short_description') !!}
         
                     @php
             $hospitalsModelClass = \Illuminate\Database\Eloquent\Relations\Relation::$morphMap['hospitals'];
