@@ -13,7 +13,7 @@ use Illuminate\Routing\Controller;
 class HospitalsController extends Controller
 {
 
-    protected function index(){
+    protected function index($slug = null){
 
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
@@ -23,6 +23,7 @@ class HospitalsController extends Controller
             ->orderBy($sortBy, $sortDir)
             ->paginate()
         ;
+        //var_dump($hospitals->toARray(), $slug);exit;
         //dd($hospitals);
         //var_dump($hospitals);exit;
         return view('HealthCare::hospitals.index', compact('hospitals'));
