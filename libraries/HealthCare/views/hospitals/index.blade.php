@@ -27,13 +27,13 @@
                         <div class="image-box style-2 mb-20 shadow-2 bordered light-gray-bg text-center">
                             <div class="overlay-container">
                                 <img src="{!! isset($hospital->featured->file_thumbnails['LARGE'])?$hospital->featured->file_thumbnails['LARGE']:'' !!}" class="mx-auto" alt="">
-                                <a href="portfolio-item.html" class="overlay-link"><i class="fa fa-link"></i></a>
+                                <a href="{{route('hospitals.index', [$hospital->slug])}}" class="overlay-link"><i class="fa fa-link"></i></a>
                             </div>
                             <div class="body">
                                 <h3>{{$hospital->title}}</h3>
                                 <div class="separator"></div>
                                 <p>{!! $hospital->short_description !!}</p>
-                                <a href="portfolio-item.html" class="btn btn-default-transparent btn-animation btn-animation--slide-horizontal margin-clear">Read More<i class="fa fa-arrow-right pl-10"></i></a>
+                                <a href="{{route('hospitals.index', [$hospital->slug])}}" class="btn btn-default-transparent btn-animation btn-animation--slide-horizontal margin-clear">Read More<i class="fa fa-arrow-right pl-10"></i></a>
                             </div>
                         </div>
                     </div>
