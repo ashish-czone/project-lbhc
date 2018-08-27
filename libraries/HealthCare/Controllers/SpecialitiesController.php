@@ -8,6 +8,7 @@
 
 namespace Czone\HealthCare\Controllers;
 
+use Czone\HealthCare\Models\Speciality;
 use Illuminate\Routing\Controller;
 class SpecialitiesController extends Controller
 {
@@ -21,7 +22,11 @@ class SpecialitiesController extends Controller
         //dd('sds');
         //return view('catalog::products.search_results', compact('products'));
 
-        $specialities = '';
+        $specialities = Speciality::with('image')
+            ->orderBy($sortBy, $sortDir)
+            ->paginate()
+        ;
+       // dd($specialities);
 
         return view('HealthCare::specialities.index', compact('specialities'));
     }
