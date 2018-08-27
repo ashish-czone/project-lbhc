@@ -14,22 +14,16 @@ class DoctorsController extends Controller
 {
 
     protected function index(){
-        $term = \Request::input('term');
 
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
-
-        //dd('sds');
-        //return view('catalog::products.search_results', compact('products'));
-
         $doctors = Doctor::with('avatar')
             ->with('specialities')
             ->applyFilters(\Request::input('filters', []))
             ->orderBy($sortBy, $sortDir)
-            ->paginate();
+            ->paginate()
+        ;
         //dd($doctors);
-        //var_dump($doctors[0]->specialities->toArray(), $doctors->toArray());exit;
-
         return view('HealthCare::doctors.index', compact('doctors'));
     }
 
