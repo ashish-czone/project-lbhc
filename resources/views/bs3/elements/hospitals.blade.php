@@ -39,8 +39,8 @@
             speed: 1000,
             slidesToShow: 4,
             slidesToScroll: 4,
-            nextArrow: '<div class="tp-rightarrow tparrows" style="left: 97%;margin-top: -211px;"></div>',
-            prevArrow: '<div class="tp-leftarrow tparrows" style="margin-top: 100px;"></div>',
+            nextArrow: '<div class="tp-rightarrow tparrows hospital-rightarrow"></div>',
+            prevArrow: '<div class="tp-leftarrow tparrows hospital-leftarrow"></div>',
         });
     })
     //# sourceURL=hospitalBlock.js
