@@ -20,7 +20,7 @@
                             <div class="row grid-space-0">
                                 <div class="col-lg-6 {{$key%2==0?'':'order-lg-2'}}">
                                     <div class="overlay-container">
-                                        <img src="{!! isset($speciality->image->file_thumbnails['LARGE'])?$speciality->image->file_thumbnails['LARGE']:'' !!}" alt="" style="width: 555px;height: 383px;">
+                                        <a href="{{route('speciality.detail', [$speciality->slug])}}"><img src="{!! isset($speciality->image->file_thumbnails['LARGE'])?$speciality->image->file_thumbnails['LARGE']:'' !!}" alt="" style="width: 555px;height: 383px;"></a>
                                     </div>
                                 </div>
                                 <div class="col-lg-6 {{$key%2==0?'':'order-lg-1'}}">
