@@ -18,11 +18,6 @@ class HospitalsController extends Controller
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
 
-        $hospitals = Hospital::with('featured')
-            ->orderBy($sortBy, $sortDir)
-            ->paginate()
-        ;
-
         $query = Hospital::with('images')
             ->orderBy($sortBy, $sortDir)
         ;
@@ -30,7 +25,11 @@ class HospitalsController extends Controller
             $query->where('slug', $slug);
         }
         $hospital = $query->firstOrFail();
-        //dd($hospitals);
-        return view('HealthCare::hospitals.index', compact('hospitals', 'hospital'));
+        $hospitals = Hospital::with('featured')
+            ->orderBy($sortBy, $sortDir)
+            ->paginate()
+        ;
+        //dd($hospital, $hospitals);
+        return view('HealthCare::hospitals.index', compact('hospital', 'hospitals'));
     }
 }

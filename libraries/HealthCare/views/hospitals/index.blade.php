@@ -8,9 +8,9 @@
                 <!-- main start -->
                 <!-- ================ -->
                 <div class="main col-lg-12">
-                    <h1 class="title">Project Title</h1>
+                    <h1 class="title">{{$hospital->title}}</h1>
                     <div class="separator-2"></div>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Atque sed, quidem quis praesentium, ut unde. Quae sed, incidunt laudantium nesciunt, optio corporis quod earum pariatur omnis illo saepe numquam suscipit, nemo placeat dignissimos eius mollitia et quas officia doloremque ipsum labore rem deserunt vero! Magnam totam delectus accusantium voluptas et, tempora quos atque, fugiat, obcaecati voluptatibus commodi illo voluptates dolore nemo quo soluta quis.</p>
+                    <p>{!! $hospital->description !!}</p>
                 </div>
                 <!-- main end -->
             </div>
