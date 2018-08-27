@@ -72,6 +72,9 @@
                     <!-- pills end -->
                     <!-- pagination start -->
                     <nav aria-label="Page navigation">
+                        <div class="justify-content-center">{{$doctors->links()}}</div>
+                    </nav>
+                   <!-- <nav aria-label="Page navigation">
                         <ul class="pagination justify-content-center">
                             <li class="page-item">
                                 <a class="page-link" href="#" aria-label="Previous">
@@ -91,7 +94,7 @@
                                 </a>
                             </li>
                         </ul>
-                    </nav>
+                    </nav>-->
                     <!-- pagination end -->
                 </div>
                 <!-- main end -->
