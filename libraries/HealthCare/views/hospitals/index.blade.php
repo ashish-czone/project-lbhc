@@ -20,7 +20,7 @@
                             <li class="text-center" data-transition="slidehorizontal" data-slotamount="default" data-masterspeed="default" data-title="">
 
                                 <!-- main image -->
-                                <img src="{!! $image->image->file !!}" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover" class="rev-slidebg">
+                                <img src="{!! $image->file !!}" alt="slidebg1" data-bgposition="center top"  data-bgrepeat="no-repeat" data-bgfit="cover" class="rev-slidebg">
 
                                 <!-- Transparent Background -->
                                 <div class="tp-caption dark-translucent-bg"
@@ -44,7 +44,7 @@
                                      data-transform_in="y:[100%];sX:1;sY:1;s:1150;e:Power4.easeInOut;"
                                      data-transform_out="y:[100%];s:1000;e:Power2.easeInOut;"
                                      data-mask_in="x:0px;y:[100%];s:inherit;e:inherit;"
-                                     data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;">{{$hospital->title}}
+                                     data-mask_out="x:inherit;y:inherit;s:inherit;e:inherit;">
                                 </div>
 
                                 <!-- LAYER NR. 2 -->
