@@ -1,23 +1,29 @@
 <?php
 
-namespace Czone\HealthCare\Models;class Speciality extends \Eloquent
-{
+namespace Czone\HealthCare\Models;
 
+use Czone\Core\Api\Traits\HasSlug;
+class Speciality extends \Eloquent
+{
+    use HasSlug;
             public $rules = [
             'title' => 'required|max:190',
             'description' => 'required',
             
             ];
+
+            protected $unique = [
+                'title',
+                'slug'
+            ];
         
-            public $unique = ["title"];
-        
-            public static $fulltextColumns = ["title","description"];
+            public static $fulltextColumns = ["title","slug","description"];
         
             public $attributes = [];
         
-            public $fillable = ["title","description"];
+            public $fillable = ["title","slug","description"];
         
-            public $adminFillable = ["title","description"];
+            public $adminFillable = ["title","slug","description"];
         
             public $casts = [
             'title' => 'text',
