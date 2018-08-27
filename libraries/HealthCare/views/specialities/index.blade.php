@@ -27,9 +27,9 @@
                                     <div class="body">
                                         <h3>{{$speciality->title}}</h3>
                                         <div class="separator-2"></div>
-                                        <p class="margin-clear">{!! $speciality->description !!}</p>
+                                        <p class="margin-clear">{!! $speciality->short_description !!}</p>
                                         <br>
-                                        <a href="#" class="btn btn-lg btn-gray-transparent btn-sm btn-animated margin-clear">Read More<i class="fa fa-arrow-right pl-10"></i></a>
+                                        <a href="{{route('speciality.detail', [$speciality->slug])}}" class="btn btn-lg btn-gray-transparent btn-sm btn-animated margin-clear">Read More<i class="fa fa-arrow-right pl-10"></i></a>
                                     </div>
                                 </div>
                             </div>

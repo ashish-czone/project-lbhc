@@ -14,21 +14,27 @@ class SpecialitiesController extends Controller
 {
 
     protected function index(){
-        $term = \Request::input('term');
 
         $sortBy = \Request::input('sortBy', 'created_at');
         $sortDir = \Request::input('sortDir', 'DESC');
-
-        //dd('sds');
-        //return view('catalog::products.search_results', compact('products'));
 
         $specialities = Speciality::with('image')
             ->orderBy($sortBy, $sortDir)
             ->paginate()
         ;
-       // dd($specialities);
-
+        // dd($specialities);
         return view('HealthCare::specialities.index', compact('specialities'));
+    }
+
+    protected function detail($slug){
+
+        $speciality = Speciality::with('image')
+            ->where('slug', $slug)
+            ->firstOrFail();
+        ;
+        dd($speciality);
+        return view('HealthCare::specialities.index', compact('speciality'));
+
     }
 
 }
