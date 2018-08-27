@@ -45,15 +45,15 @@
                                 <div class="row grid-space-0">
                                     <div class="col-md-6 col-lg-4 col-xl-3">
                                         <div class="overlay-container">
-                                            <a href="{{route('doctor.profile', ['id'=> $doctor->id])}}"><img src="{!! isset($doctor->avatar->file_thumbnails['LARGE'])?$doctor->avatar->file_thumbnails['LARGE']:'' !!}" alt=""></a>
+                                            <a href="{{route('doctor.profile', [$doctor->slug])}}"><img src="{!! isset($doctor->avatar->file_thumbnails['LARGE'])?$doctor->avatar->file_thumbnails['LARGE']:'' !!}" alt=""></a>
                                         </div>
                                     </div>
                                     <div class="col-md-6 col-lg-8 col-xl-9">
                                         <div class="body">
                                             <h3 class="margin-clear">
-                                                <a href="{{route('doctor.profile', ['id'=> $doctor->id])}}">{{$doctor->title}}</a>
+                                                <a href="{{route('doctor.profile', [$doctor->slug])}}">{{$doctor->title}}</a>
                                             </h3>
-                                            <p><a href="{{route('doctor.profile', ['id'=> $doctor->id])}}">{{$doctor->degree}}</a></p>
+                                            <p><a href="{{route('doctor.profile', [$doctor->slug])}}">{{$doctor->degree}}</a></p>
                                             @if($doctor->specialities->isNotEmpty())
                                             <p>
                                                 @foreach($doctor->specialities as $speciality)
