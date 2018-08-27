@@ -57,7 +57,7 @@
                                             @if($doctor->specialities->isNotEmpty())
                                             <p>
                                                 @foreach($doctor->specialities as $speciality)
-                                                    <a href="#" class="btn-sm-link">{{$speciality->title}}</a>
+                                                    <a href="{{route('speciality.detail', [$speciality->slug])}}" class="btn-sm-link">{{$speciality->title}}</a>
                                                 @endforeach
                                             </p>
                                             @endif
