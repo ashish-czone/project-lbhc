@@ -11,7 +11,7 @@
 
                     <!-- page-title start -->
                     <!-- ================ -->
-                    <h1 class="page-title">Shop Product</h1>
+                    <h1 class="page-title">{{$doctor->title}}</h1>
                     <div class="separator-2"></div>
                     <!-- page-title end -->
 
@@ -58,54 +58,15 @@
                         </div>
                         <div class="col-lg-8 pv-30">
                             <h2 class="mt-4">Description</h2>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quidem debitis enim facilis porro quia in voluptates praesentium, cupiditate, dolorum. Facilis minus, quidem! Id perspiciatis labore praesentium voluptatibus assumenda odio, magni.</p>
-                            <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit</h4>
-                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non sint beatae delectus obcaecati eveniet nulla voluptate odio est laborum veniam? Natus nemo provident, voluptate molestias sint, nam dolor blanditiis minus!</p>
+                            <p>{!! $doctor->description !!}</p>
                             <hr class="mb-10">
+                            @if($doctor->specialities->isNotEmpty())
                             <div class="clearfix mb-20">
-                    <span>
-                      <i class="fa fa-star text-default"></i>
-                      <i class="fa fa-star text-default"></i>
-                      <i class="fa fa-star text-default"></i>
-                      <i class="fa fa-star text-default"></i>
-                      <i class="fa fa-star"></i>
-                    </span>
-                                <a href="#" class="wishlist"><i class="fa fa-heart-o pl-10 pr-1"></i>Wishlist</a>
-                                <ul class="pl-20 pull-right social-links circle small clearfix margin-clear animated-effect-1">
-                                    <li class="twitter"><a href="#"><i class="fa fa-twitter"></i></a></li>
-                                    <li class="googleplus"><a href="#"><i class="fa fa-google-plus"></i></a></li>
-                                    <li class="facebook"><a href="#"><i class="fa fa-facebook"></i></a></li>
-                                </ul>
+                                @foreach($doctor->specialities as $key=>$speciality)
+                                    <a href="#" class="wishlist"><i class="fa {{$key==0?'':'pr-3'}}"></i>{{$speciality->title}}</a>
+                                @endforeach
                             </div>
-                            <form class="clearfix row grid-space-10">
-                                <div class="form-group col-lg-4">
-                                    <label>Quantity</label>
-                                    <input type="text" class="form-control" value="1">
-                                </div>
-                                <div class="form-group col-lg-4">
-                                    <label>Color</label>
-                                    <select class="form-control">
-                                        <option>Red</option>
-                                        <option>White</option>
-                                        <option>Black</option>
-                                        <option>Blue</option>
-                                        <option>Orange</option>
-                                    </select>
-                                </div>
-                                <div class="form-group col-lg-4">
-                                    <label>Size</label>
-                                    <select class="form-control">
-                                        <option>5.3"</option>
-                                        <option>5.7"</option>
-                                    </select>
-                                </div>
-                            </form>
-                            <div class="light-gray-bg p-20 bordered clearfix">
-                                <span class="product price"><i class="fa fa-tag pr-10"></i>$99.00</span>
-                                <div class="product elements-list pull-right clearfix">
-                                    <input type="submit" value="Add to Cart" class="margin-clear btn btn-default">
-                                </div>
-                            </div>
+                            @endif
                         </div>
                     </div>
                 </div>
