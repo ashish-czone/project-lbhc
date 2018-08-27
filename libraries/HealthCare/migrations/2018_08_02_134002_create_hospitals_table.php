@@ -24,6 +24,8 @@ class CreateHospitalsTable extends Migration
                                     ;
                                                 $table->text('description')
                                     ;
+            $table->text('short_description')
+            ;
         
 
         });
