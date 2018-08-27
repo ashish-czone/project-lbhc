@@ -9,6 +9,7 @@
         ]) !!}
 
                         {!! \BsForm::text('title') !!}
+                        {!! \BsForm::text('slug') !!}
         
                         {!! \BsForm::editor('description') !!}
         
