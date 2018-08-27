@@ -19,6 +19,7 @@ class CreateDoctorsTable extends Migration
 
                                                 $table->string('title', 190)
                                     ;
+            $table->string('slug', 190);
                                                 $table->string('degree', 1000)
                                     ;
                                                 $table->text('description')
