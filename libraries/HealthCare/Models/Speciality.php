@@ -11,7 +11,7 @@ class Speciality extends \Eloquent
             public $rules = [
             'title' => 'required|max:190',
             'description' => 'required',
-            
+            'short_description' => 'required',
             ];
 
             protected $unique = [
@@ -19,18 +19,18 @@ class Speciality extends \Eloquent
                 'slug'
             ];
         
-            public static $fulltextColumns = ["title","slug","description"];
+            public static $fulltextColumns = ["title","slug","description", "short_description"];
         
             public $attributes = [];
         
-            public $fillable = ["title","slug","description"];
+            public $fillable = ["title","slug","description","short_description"];
         
-            public $adminFillable = ["title","slug","description"];
+            public $adminFillable = ["title","slug","description","short_description"];
         
             public $casts = [
             'title' => 'text',
             'description' => 'editor',
-            
+            'short_description' => 'editor',
             ];
 
         public function hospitals(){
