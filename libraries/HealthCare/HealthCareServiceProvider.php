@@ -49,6 +49,10 @@ class HealthCareServiceProvider extends ServiceProvider
             $this->loadViewsFrom(__DIR__.'/views', 'HealthCare');
             $this->loadMigrationsFrom(__DIR__.'/migrations');
 
+            config([
+                'themes.customers_theme' => 'bs3'
+            ]);
+
             \Theme::set('bs3');
 
             Relation::morphMap([
