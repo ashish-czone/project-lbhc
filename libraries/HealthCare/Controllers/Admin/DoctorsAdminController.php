@@ -17,4 +17,6 @@ class DoctorsAdminController extends Controller
                         'avatar',
                 ];
 
+
+
 }

@@ -9,8 +9,27 @@
         ]) !!}
 
                         {!! \BsForm::text('title') !!}
-        
+                        {!! \BsForm::text('slug') !!}
                         {!! \BsForm::editor('description') !!}
+                        {!! \BsForm::editor('short_description') !!}
+
+                        {!! BsForm::fileupload('image', 'image', isset($model)?$model->image:NULL, [
+                            'id' => 'image',
+                            'multiple' => false,
+                            'alt' => true,
+                            'initiateVue'   =>  true
+                            ],
+                            route('media.upload', [
+                                    'guard' => config('auth.defaults.guard'),
+                                    'uploadable_type' => 'specialities',
+                                    'uploadable_id' => isset($model)?$model->getKey():NULL
+                                    ]),
+                                url(config('auth.defaults.guard').'/media/media/delete'),
+                                [
+                                'type' => 'image',
+                                 'media_type' => 'image'
+                                 ]) !!}
+
         
                     @php
             $hospitalsModelClass = \Illuminate\Database\Eloquent\Relations\Relation::$morphMap['hospitals'];

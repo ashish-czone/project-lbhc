@@ -11,7 +11,7 @@
                             <h2 class="mt-4">Waste no more time</h2>
                         </div>
                         <div class="col-md-4">
-                            <p class="mt-3"><a href="#" class="btn btn-animated btn-lg btn-gray-transparent">Call<i class="fa fa-phone pl-20"></i></a></p>
+                            <p class="mt-3"><a href="#" class="btn btn-animated btn-lg btn-gray-transparent">Contact Us<i class="fa fa-angle-double-right pl-20"></i></a></p>
                         </div>
                     </div>
                 </div>
@@ -73,34 +73,13 @@
                                     </ul>
                                 </div>
                                 <div class="col-lg-6">
-                                    <div id="map-canvas"></div>
+
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-4">
-                        <div class="footer-content">
-                            <h2 class="title">Contact Us</h2>
-                            <br>
-                            <form class="margin-clear">
-                                <div class="form-group has-feedback">
-                                    <label class="sr-only" for="name2">Name</label>
-                                    <input type="text" class="form-control" id="name2" placeholder="Name" required>
-                                    <i class="fa fa-user form-control-feedback"></i>
-                                </div>
-                                <div class="form-group has-feedback">
-                                    <label class="sr-only" for="email2">Email address</label>
-                                    <input type="email" class="form-control" id="email2" placeholder="Enter email" required>
-                                    <i class="fa fa-envelope form-control-feedback"></i>
-                                </div>
-                                <div class="form-group has-feedback">
-                                    <label class="sr-only" for="message2">Message</label>
-                                    <textarea class="form-control" rows="6" id="message2" placeholder="Message" required></textarea>
-                                    <i class="fa fa-pencil form-control-feedback"></i>
-                                </div>
-                                <input type="submit" value="Send" class="margin-clear submit-button btn btn-default">
-                            </form>
-                        </div>
+
                     </div>
                 </div>
             </div>

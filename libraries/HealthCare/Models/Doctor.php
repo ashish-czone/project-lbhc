@@ -1,27 +1,32 @@
 <?php
 
 namespace Czone\HealthCare\Models;use Czone\Core\Media\Traits\HasMedia;
+
+use Czone\Core\Api\Traits\HasSlug;
 use Czone\Core\Media\Models\Media;
 class Doctor extends \Eloquent
 {
 
-use HasMedia;
+use HasMedia, HasSlug;
             public $rules = [
             'title' => 'required|max:190',
             'degree' => 'required|max:1000',
             'description' => 'required',
             
             ];
+
+            protected $unique = [
+                'title',
+                'slug'
+            ];
         
-            public $unique = [];
-        
-            public static $fulltextColumns = ["title","description"];
+            public static $fulltextColumns = ["title","slug","description"];
         
             public $attributes = [];
         
-            public $fillable = ["title","degree","description"];
+            public $fillable = ["title","slug","degree","description"];
         
-            public $adminFillable = ["title","degree","description"];
+            public $adminFillable = ["title","slug","degree","description"];
         
             public $casts = [
             'title' => 'text',

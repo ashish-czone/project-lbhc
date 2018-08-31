@@ -9,11 +9,14 @@
         ]) !!}
 
                         {!! \BsForm::text('title') !!}
+                        {!! \BsForm::text('slug') !!}
         
                         {!! \BsForm::textarea('address') !!}
         
                         {!! \BsForm::editor('description') !!}
-        
+
+                        {!! \BsForm::editor('short_description') !!}
+
                     @php
             $doctorsModelClass = \Illuminate\Database\Eloquent\Relations\Relation::$morphMap['doctors'];
             $doctorsModel = app($doctorsModelClass);
@@ -32,7 +35,7 @@
                 
         {!! BsForm::fileupload('featured', 'featured', isset($model)?$model->featured:NULL, [
         'id' => 'featured',
-        'multiple' => true,
+        'multiple' => false,
         'alt' => true,
         'initiateVue'   =>  true
         ],

@@ -49,6 +49,11 @@ class HealthCareServiceProvider extends ServiceProvider
             $this->loadViewsFrom(__DIR__.'/views', 'HealthCare');
             $this->loadMigrationsFrom(__DIR__.'/migrations');
 
+            config([
+                'themes.customers_theme' => 'bs3'
+            ]);
+
+            \Theme::set('bs3');
 
             Relation::morphMap([
 
@@ -76,7 +81,7 @@ class HealthCareServiceProvider extends ServiceProvider
 
 
                                             [
-                                'title' =>  'hospitals',
+                                'title' =>  'Hospitals',
                                 'url'   =>  url('/admin/HealthCare/hospitals/index'),
                                 'matches' =>  'admin/HealthCare/hospitals/*',
                                 'priority' => 1,
@@ -90,7 +95,7 @@ class HealthCareServiceProvider extends ServiceProvider
 
 
                                             [
-                                'title' =>  'doctors',
+                                'title' =>  'Doctors',
                                 'url'   =>  url('/admin/HealthCare/doctors/index'),
                                 'matches' =>  'admin/HealthCare/doctors/*',
                                 'priority' => 1,
@@ -101,7 +106,7 @@ class HealthCareServiceProvider extends ServiceProvider
                             ],
 
                                             [
-                                'title' =>  'specialities',
+                                'title' =>  'Specialities',
                                 'url'   =>  url('/admin/HealthCare/specialities/index'),
                                 'matches' =>  'admin/HealthCare/specialities/*',
                                 'priority' => 1,

@@ -7,70 +7,12 @@
     <!-- ================ -->
     <div class="header-top colored">
         <div class="container">
-            <div class="row">
+            <div class="row align-items-center">
                 <div class="col-2 col-md-5">
                     <!-- header-top-first start -->
                     <!-- ================ -->
-                    <div class="header-top-first clearfix">
-                        <ul class="social-links circle small clearfix hidden-sm-down">
-                            @if(config('twitter'))
-                                <li class="twitter"><a href="{{config('twitter')}}" target="_blank"><i class="fa fa-twitter"></i></a></li>
-                            @endif
-                            @if(config('skype'))
-                                <li class="skype"><a href="{{config('skype')}}" target="_blank"><i class="fa fa-skype"></i></a></li>
-                            @endif
-                            @if(config('linkedin'))
-                                <li class="linkedin"><a href="{{config('linkedin')}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-                            @endif
-                            @if(config('googleplus'))
-                                <li class="googleplus"><a href="{{config('googleplus')}}" target="_blank"><i class="fa fa-google-plus"></i></a></li>
-                            @endif
-                            @if(config('youtube'))
-                                <li class="youtube"><a href="{{config('youtube')}}" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-                            @endif
-                            @if(config('flickr'))
-                                <li class="flickr"><a href="{{config('flickr')}}" target="_blank"><i class="fa fa-flickr"></i></a></li>
-                            @endif
-
-                            @if(config('facebook'))
-                                <li class="facebook"><a href="{{config('facebook')}}" target="_blank"><i class="fa fa-facebook"></i></a></li>
-                            @endif
-                            @if(config('pinterest'))
-                                <li class="pinterest"><a href="{{config('pinterest')}}" target="_blank"><i class="fa fa-pinterest"></i></a></li>
-                            @endif
-                        </ul>
-                        <div class="social-links hidden-md-up circle small">
-                            <div class="btn-group dropdown">
-                                <button id="header-top-drop-1" type="button" class="btn dropdown-toggle dropdown-toggle--no-caret" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fa fa-share-alt"></i></button>
-                                <ul class="dropdown-menu dropdown-animation" aria-labelledby="header-top-drop-1">
-                                    @if(config('twitter'))
-                                        <li class="twitter"><a href="{{config('twitter')}}" target="_blank"><i class="fa fa-twitter"></i></a></li>
-                                    @endif
-                                    @if(config('skype'))
-                                        <li class="skype"><a href="{{config('skype')}}" target="_blank"><i class="fa fa-skype"></i></a></li>
-                                    @endif
-                                    @if(config('linkedin'))
-                                        <li class="linkedin"><a href="{{config('linkedin')}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-                                    @endif
-                                    @if(config('googleplus'))
-                                        <li class="googleplus"><a href="{{config('googleplus')}}" target="_blank"><i class="fa fa-google-plus"></i></a></li>
-                                    @endif
-                                    @if(config('youtube'))
-                                        <li class="youtube"><a href="{{config('youtube')}}" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
-                                    @endif
-                                    @if(config('flickr'))
-                                        <li class="flickr"><a href="{{config('flickr')}}" target="_blank"><i class="fa fa-flickr"></i></a></li>
-                                    @endif
-
-                                    @if(config('facebook'))
-                                        <li class="facebook"><a href="{{config('facebook')}}" target="_blank"><i class="fa fa-facebook"></i></a></li>
-                                    @endif
-                                    @if(config('pinterest'))
-                                        <li class="pinterest"><a href="{{config('pinterest')}}" target="_blank"><i class="fa fa-pinterest"></i></a></li>
-                                    @endif
-                                </ul>
-                            </div>
-                        </div>
+                    <div class="header-top-first header-top-text clearfix">
+                        {{config('app.name')}}
                     </div>
                     <!-- header-top-first end -->
                 </div>
@@ -81,9 +23,9 @@
 
                     <div id="header-top-second"  class="clearfix text-right">
                         <ul class="list-inline">
-                            <li class="list-inline-item"><div id="google_translate_element"></div></li>
-                            <li class="list-inline-item"><a class="link-light" href="#"><i class="fa fa-user-md pr-1"></i>Find a Doctor</a></li>
+                            <li class="list-inline-item"><a class="link-light" href="mailto:email@domain.com"><i class="fa fa-envelope-o pr-1"></i></a></li>
                             <li class="list-inline-item hidden-md-down"><strong class="pl-1">Call Us:</strong> +12 123 123 123</li>
+                            <li class="list-inline-item"><div id="google_translate_element"></div></li>
                         </ul>
                     </div>
                     <!-- header-top-second end -->
@@ -108,7 +50,7 @@
                 <div class="col-md-auto hidden-md-down pl-3">
                     <!-- header-first start -->
                     <!-- ================ -->
-                    <div class="header-first clearfix">
+                    <div class="header-first pt-1 clearfix">
 
                         <!-- logo -->
                         <div id="logo" class="logo">
@@ -120,9 +62,7 @@
                         </div>
 
                         <!-- name-and-slogan -->
-                        <div class="site-slogan">
-
-                        </div>
+                        <div class="site-slogan">{{config('app.site_slogan')}}</div>
 
                     </div>
                     <!-- header-first end -->
@@ -152,9 +92,7 @@
                                     </div>
 
                                     <!-- name-and-slogan -->
-                                    <div class="site-slogan">
-
-                                    </div>
+                                    <div class="site-slogan">{{config('app.site_slogan')}}</div>
 
                                 </div>
 
@@ -164,7 +102,7 @@
 
                                 <div class="collapse navbar-collapse" id="navbar-collapse-1">
                                     <!-- main-menu -->
-                                        @include('elements.topmenu')
+                                        {!! \Czone\Theme\Themes\ThemeHelper::themePosition('top_menu') !!}
                                     <!-- main-menu end -->
                                 </div>
                             </nav>
@@ -177,7 +115,7 @@
                 <div class="col-auto hidden-md-down pl-0 pl-md-1">
                     <!-- header dropdown buttons -->
                     <div class="header-dropdown-buttons">
-                        <a href="page-contact.html" class="btn btn-sm hidden-xs btn-default">Apointment <i class="fa fa-hospital-o pl-1"></i></a>
+                        <a href="page-contact.html" class="btn btn-sm hidden-xs btn-default">Contact Us <i class="fa fa-hospital-o pl-1"></i></a>
                     </div>
                     <!-- header dropdown buttons end -->
                 </div>
